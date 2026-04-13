@@ -364,10 +364,12 @@ MKScannerDeviceModelDelegate>
 /// 当前MQTT服务器连接状态发生改变
 - (void)serverManagerStateChanged {
     if ([MKGTMQTTDataManager shared].state == MKGTMQTTSessionManagerStateConnecting) {
-        UINavigationBar *navBar = self.navigationController.navigationBar;
-        [self.loadingView showText:@"Connecting..."
-                         superView:navBar
-                          animated:YES];
+        UIView *customNavBar = [self valueForKey:@"customNavBar"];
+        if (customNavBar) {
+            [self.loadingView showText:@"Connecting..."
+                             superView:customNavBar
+                              animated:YES];
+        }
         return;
     }
     if ([MKGTMQTTDataManager shared].state == MKGTMQTTSessionManagerStateConnected) {
