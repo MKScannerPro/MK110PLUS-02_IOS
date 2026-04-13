@@ -143,15 +143,15 @@ MKTextFieldCellDelegate>
 #pragma mark - UI
 - (void)loadSubViews {
     self.defaultTitle = @"T&H data sample rate";
-    self.titleLabel.font = MKFont(15.f);
+    [self setNavTitleFont:MKFont(15.f)];
     [self.rightButton setImage:LOADICON(@"MKScannerCommonModule", @"MKScannerTHDataSampleRateController", @"mk_scanner_saveIcon.png") forState:UIControlStateNormal];
-    self.titleLabel.font = MKFont(15.f);
+    [self setNavTitleFont:MKFont(15.f)];
     [self.view addSubview:self.tableView];
     [self.tableView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
         make.right.mas_equalTo(0);
-        make.top.mas_equalTo(self.view.mas_safeAreaLayoutGuideTop);
-        make.bottom.mas_equalTo(self.view.mas_safeAreaLayoutGuideBottom);
+        make.top.equalTo(self.view).offset(kTopBarHeight);
+        make.bottom.equalTo(self.view).offset(-kSafeAreaHeight);
     }];
 }
 

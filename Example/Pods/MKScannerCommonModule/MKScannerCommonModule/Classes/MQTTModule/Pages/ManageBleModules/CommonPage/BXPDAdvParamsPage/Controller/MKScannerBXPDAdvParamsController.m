@@ -132,10 +132,15 @@ MKScannerBXPAdvParamsCellDelegate>
         cellModel.slotIndex = [dic[@"channel"] integerValue];
         MKScannerBXPAdvParamsCellSlotType slotType = [self fetchSlotType:[dic[@"channel_type"] integerValue]];
         cellModel.slotType = slotType;
+        cellModel.bxpTag = self.protocol.isTag;
         if (slotType != MKScannerBXPAdvParamsCellSlotTypeNoData) {
             cellModel.triggerType = [dic[@"trigger_type"] integerValue];
-            cellModel.interval = [NSString stringWithFormat:@"%ld",(long)([dic[@"adv_interval"] integerValue] / (self.protocol.multiples > 0 ? self.protocol.multiples : 1))];
-            cellModel.txPower = [self fetchTxPower:[dic[@"tx_power"] integerValue]];
+            cellModel.interval = [NSString stringWithFormat:@"%ld",(long)([dic[@"adv_interval"] integerValue] / (self.protocol.isTag? 1 : 100))];
+            if (self.protocol.isTag) {
+                cellModel.txPower = [self fetchTagTxPower:[dic[@"tx_power"] integerValue]];
+            } else {
+                cellModel.txPower = [self fetchTxPower:[dic[@"tx_power"] integerValue]];
+            }
         }
         [self.dataList addObject:cellModel];
     }
@@ -168,6 +173,9 @@ MKScannerBXPAdvParamsCellDelegate>
     }
     if (slotType == 0x70) {
         return MKScannerBXPAdvParamsCellSlotTypeHT;
+    }
+    if (slotType == 0x80) {
+        return MKScannerBXPAdvParamsCellSlotTypeTag;
     }
     if (slotType == 0xff) {
         return MKScannerBXPAdvParamsCellSlotTypeNoData;
@@ -203,16 +211,47 @@ MKScannerBXPAdvParamsCellDelegate>
     return 0;
 }
 
+- (NSInteger)fetchTagTxPower:(NSInteger)txPower {
+    if (txPower == -20) {
+        return 0;
+    }
+    if (txPower == -16) {
+        return 1;
+    }
+    if (txPower == -12) {
+        return 2;
+    }
+    if (txPower == -8) {
+        return 3;
+    }
+    if (txPower == -4) {
+        return 4;
+    }
+    if (txPower == 0) {
+        return 5;
+    }
+    if (txPower == 3) {
+        return 6;
+    }
+    if (txPower == 4) {
+        return 7;
+    }
+    if (txPower == 6) {
+        return 8;
+    }
+    return 0;
+}
+
 #pragma mark - UI
 - (void)loadSubViews {
     self.defaultTitle = @"Advertisement parameters";
-    self.titleLabel.font = MKFont(15.f);
+    [self setNavTitleFont:MKFont(15.f)];
     [self.view addSubview:self.tableView];
     [self.tableView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
         make.right.mas_equalTo(0);
-        make.top.mas_equalTo(self.view.mas_safeAreaLayoutGuideTop);
-        make.bottom.mas_equalTo(self.view.mas_safeAreaLayoutGuideBottom);
+        make.top.equalTo(self.view).offset(kTopBarHeight);
+        make.bottom.equalTo(self.view).offset(-kSafeAreaHeight);
     }];
 }
 

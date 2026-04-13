@@ -314,7 +314,7 @@ mk_gt_centralManagerScanDelegate>
 
 #pragma mark - UI
 - (void)loadSubViews {
-    self.titleLabel.text = @"Add Device";
+    self.defaultTitle = @"Add Device";
     [self.rightButton setImage:nil forState:UIControlStateNormal];
     [self.rightButton addSubview:self.refreshIcon];
     [self.refreshIcon mas_makeConstraints:^(MASConstraintMaker *make) {
@@ -328,8 +328,8 @@ mk_gt_centralManagerScanDelegate>
     [self.tableView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(10.f);
         make.right.mas_equalTo(-10.f);
-        make.top.mas_equalTo(self.view.mas_safeAreaLayoutGuideTop);
-        make.bottom.mas_equalTo(self.view.mas_safeAreaLayoutGuideBottom);
+        make.top.equalTo(self.view).offset(kTopBarHeight);
+        make.bottom.equalTo(self.view).offset(-kSafeAreaHeight);
     }];
 }
 
