@@ -342,11 +342,11 @@ typedef NS_ENUM(NSInteger, mk_gt_filterByNanoBeaconAdvType) {
  */
 @property (nonatomic, assign)NSInteger txPower;
 
+@property (nonatomic, assign)NSInteger rssi1m;
+
 @end
 
 @protocol gt_advertiseBeaconV2Protocol <gt_advertiseBeaconProtocol>
-
-@property (nonatomic, assign)NSInteger rssi1M;
 
 @property (nonatomic, assign)BOOL connectable;
 

@@ -46,7 +46,7 @@
  */
 @property (nonatomic, assign)NSInteger txPower;
 
-@property (nonatomic, assign)NSInteger rssi1M;
+@property (nonatomic, assign)NSInteger rssi1m;
 
 @property (nonatomic, assign)BOOL connectable;
 
@@ -67,9 +67,9 @@
         self.uuid = SafeStr(returnData[@"data"][@"uuid"]);
         self.advInterval = [NSString stringWithFormat:@"%@",returnData[@"data"][@"adv_interval"]];
         self.txPower = [returnData[@"data"][@"tx_power"] integerValue];
+        self.rssi1m = [returnData[@"data"][@"rssi_1m"] integerValue];
         if (self.isV2) {
             self.connectable = ([returnData[@"data"][@"connectable"] integerValue] == 1);
-            self.rssi1m = [returnData[@"data"][@"rssi_1m"] integerValue];
         }
         if (sucBlock) {
             sucBlock();
@@ -86,10 +86,9 @@
     dataModel.uuid = self.uuid;
     dataModel.advInterval = [self.advInterval integerValue];
     dataModel.txPower = self.txPower;
-    
+    dataModel.rssi1m = self.rssi1m;
     
     if (self.isV2) {
-        dataModel.rssi1M = self.rssi1m;
         dataModel.connectable = self.connectable;
         [MKGTMQTTInterface gt_configV2AdvertiseBeaconParams:dataModel
                                                  macAddress:[MKScannerDeviceModelManager shared].macAddress

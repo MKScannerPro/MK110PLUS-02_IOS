@@ -23,14 +23,25 @@
       "MKGatewayMeteringTwo/Assets/*.png"
     ]
   },
+  "dependencies": {
+    "MLInputDodger": [
+
+    ],
+    "MKBaseModuleLibrary": [
+
+    ],
+    "MKCustomUIModule": [
+
+    ],
+    "MKScannerCommonModule": [
+
+    ]
+  },
   "subspecs": [
     {
       "name": "Target",
-      "source_files": "MKGatewayMeteringTwo/Classes/Target/**",
+      "source_files": "MKGatewayMeteringTwo/Classes/Target/**/*.{h,m}",
       "dependencies": {
-        "MKBaseModuleLibrary": [
-
-        ],
         "MKGatewayMeteringTwo/Functions": [
 
         ]
@@ -38,32 +49,32 @@
     },
     {
       "name": "CTMediator",
-      "source_files": "MKGatewayMeteringTwo/Classes/CTMediator/**",
+      "source_files": "MKGatewayMeteringTwo/Classes/CTMediator/**/*.{h,m}",
       "dependencies": {
         "CTMediator": [
-
-        ],
-        "MKBaseModuleLibrary": [
 
         ]
       }
     },
     {
       "name": "DeviceModel",
-      "source_files": "MKGatewayMeteringTwo/Classes/DeviceModel/**",
+      "source_files": "MKGatewayMeteringTwo/Classes/DeviceModel/**/*.{h,m}",
       "dependencies": {
         "MKBaseModuleLibrary": [
 
         ],
-        "MKGatewayMeteringTwo/SDK/MQTT": [
+        "MKGatewayMeteringTwo/SDK": [
 
         ]
       }
     },
     {
       "name": "DatabaseManager",
-      "source_files": "MKGatewayMeteringTwo/Classes/DatabaseManager/**",
+      "source_files": "MKGatewayMeteringTwo/Classes/DatabaseManager/**/*.{h,m}",
       "dependencies": {
+        "MKGatewayMeteringTwo/SDK": [
+
+        ],
         "FMDB": [
 
         ],
@@ -74,50 +85,19 @@
     },
     {
       "name": "SDK",
-      "subspecs": [
-        {
-          "name": "BLE",
-          "source_files": "MKGatewayMeteringTwo/Classes/SDK/BLE/**",
-          "dependencies": {
-            "MKBaseBleModule": [
+      "source_files": "MKGatewayMeteringTwo/Classes/SDK/**/*.{h,m}",
+      "dependencies": {
+        "MKBaseBleModule": [
 
-            ]
-          }
-        },
-        {
-          "name": "MQTT",
-          "subspecs": [
-            {
-              "name": "Manager",
-              "source_files": "MKGatewayMeteringTwo/Classes/SDK/MQTT/Manager/**",
-              "dependencies": {
-                "MKBaseModuleLibrary": [
+        ],
+        "MKBaseMQTTModule": [
 
-                ],
-                "MKBaseMQTTModule": [
-
-                ]
-              }
-            },
-            {
-              "name": "SDK",
-              "source_files": "MKGatewayMeteringTwo/Classes/SDK/MQTT/SDK/**",
-              "dependencies": {
-                "MKBaseModuleLibrary": [
-
-                ],
-                "MKGatewayMeteringTwo/SDK/MQTT/Manager": [
-
-                ]
-              }
-            }
-          ]
-        }
-      ]
+        ]
+      }
     },
     {
       "name": "LoginManager",
-      "source_files": "MKGatewayMeteringTwo/Classes/LoginManager/**",
+      "source_files": "MKGatewayMeteringTwo/Classes/LoginManager/**/*.{h,m}",
       "dependencies": {
         "MKIotCloudManager": [
 
@@ -126,577 +106,39 @@
     },
     {
       "name": "ScannerModuleManager",
-      "source_files": "MKGatewayMeteringTwo/Classes/ScannerModuleManager/**",
+      "source_files": "MKGatewayMeteringTwo/Classes/ScannerModuleManager/**/*.{h,m}",
       "dependencies": {
         "MKScannerCommonModule": [
 
         ],
-        "MKGatewayMeteringTwo/SDK/MQTT": [
+        "MKGatewayMeteringTwo/SDK": [
 
         ]
       }
     },
     {
       "name": "Functions",
+      "source_files": "MKGatewayMeteringTwo/Classes/Functions/**/*.{h,m}",
       "dependencies": {
         "MKGatewayMeteringTwo/SDK": [
-
-        ],
-        "MKGatewayMeteringTwo/CTMediator": [
-
-        ],
-        "MKGatewayMeteringTwo/DeviceModel": [
 
         ],
         "MKGatewayMeteringTwo/DatabaseManager": [
 
         ],
-        "MKGatewayMeteringTwo/ScannerModuleManager": [
+        "MKGatewayMeteringTwo/DeviceModel": [
+
+        ],
+        "MKGatewayMeteringTwo/CTMediator": [
 
         ],
         "MKGatewayMeteringTwo/LoginManager": [
 
         ],
-        "MKBaseModuleLibrary": [
-
-        ],
-        "MKCustomUIModule": [
-
-        ],
-        "MKScannerCommonModule": [
-
-        ],
-        "MLInputDodger": [
+        "MKGatewayMeteringTwo/ScannerModuleManager": [
 
         ]
-      },
-      "subspecs": [
-        {
-          "name": "AddDeviceModules",
-          "subspecs": [
-            {
-              "name": "ParamsModel",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/AddDeviceModules/ParamsModel/**"
-            },
-            {
-              "name": "Pages",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel": [
-
-                ]
-              },
-              "subspecs": [
-                {
-                  "name": "BleWifiSettingsPage",
-                  "subspecs": [
-                    {
-                      "name": "Controller",
-                      "source_files": "MKGatewayMeteringTwo/Classes/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Controller/**",
-                      "dependencies": {
-                        "MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Model": [
-
-                        ],
-                        "MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/View": [
-
-                        ]
-                      }
-                    },
-                    {
-                      "name": "Model",
-                      "source_files": "MKGatewayMeteringTwo/Classes/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Model/**"
-                    },
-                    {
-                      "name": "View",
-                      "source_files": "MKGatewayMeteringTwo/Classes/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/View/**"
-                    }
-                  ]
-                },
-                {
-                  "name": "BleMeteringSettingsPage",
-                  "subspecs": [
-                    {
-                      "name": "Controller",
-                      "source_files": "MKGatewayMeteringTwo/Classes/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage/Controller/**",
-                      "dependencies": {
-                        "MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage/Model": [
-
-                        ]
-                      }
-                    },
-                    {
-                      "name": "Model",
-                      "source_files": "MKGatewayMeteringTwo/Classes/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage/Model/**"
-                    }
-                  ]
-                },
-                {
-                  "name": "ConnectSuccessPage",
-                  "subspecs": [
-                    {
-                      "name": "Controller",
-                      "source_files": "MKGatewayMeteringTwo/Classes/Functions/AddDeviceModules/Pages/ConnectSuccessPage/Controller/**"
-                    }
-                  ]
-                },
-                {
-                  "name": "DeviceParamsListPage",
-                  "subspecs": [
-                    {
-                      "name": "Model",
-                      "source_files": "MKGatewayMeteringTwo/Classes/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Model/**"
-                    },
-                    {
-                      "name": "Controller",
-                      "source_files": "MKGatewayMeteringTwo/Classes/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Controller/**",
-                      "dependencies": {
-                        "MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Model": [
-
-                        ],
-                        "MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage": [
-
-                        ],
-                        "MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage": [
-
-                        ],
-                        "MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/ConnectSuccessPage": [
-
-                        ]
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "DeviceDataPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/DeviceDataPage/Controller/**",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/DeviceDataPage/View": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/SettingPages": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/PowerMeteringModules": [
-
-                ]
-              }
-            },
-            {
-              "name": "View",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/DeviceDataPage/View/**"
-            }
-          ]
-        },
-        {
-          "name": "PowerMeteringModules",
-          "subspecs": [
-            {
-              "name": "PowerMeteringPage",
-              "subspecs": [
-                {
-                  "name": "Controller",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/PowerMeteringModules/PowerMeteringPage/Controller/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage": [
-
-                    ],
-                    "MKGatewayMeteringTwo/Functions/PowerMeteringModules/PowerMeteringPage/Model": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "Model",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/PowerMeteringModules/PowerMeteringPage/Model/**"
-                }
-              ]
-            },
-            {
-              "name": "MeteringParamsPage",
-              "subspecs": [
-                {
-                  "name": "Controller",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/PowerMeteringModules/MeteringParamsPage/Controller/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage/Model": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "Model",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/PowerMeteringModules/MeteringParamsPage/Model/**"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "DeviceListPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/DeviceListPage/Controller/**",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/DeviceListPage/View": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/DeviceListPage/Model": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/ServerForApp": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/ScanPage": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/DeviceDataPage": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/SyncDevicePage": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/DeviceListPage/Model/**"
-            },
-            {
-              "name": "View",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/DeviceListPage/View/**",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/DeviceListPage/Model": [
-
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "FilterPages",
-          "subspecs": [
-            {
-              "name": "RawFilterModels",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/FilterPages/RawFilterModels/**"
-            },
-            {
-              "name": "UploadOptionPage",
-              "subspecs": [
-                {
-                  "name": "Controller",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/FilterPages/UploadOptionPage/Controller/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage/Model": [
-
-                    ],
-                    "MKGatewayMeteringTwo/Functions/FilterPages/RawFilterModels": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "Model",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/FilterPages/UploadOptionPage/Model/**"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "ManageBleDevicesPage",
-          "subspecs": [
-            {
-              "name": "Manager",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Manager/**"
-            },
-            {
-              "name": "Adopter",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Adopter/**",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model": [
-
-                ]
-              }
-            },
-            {
-              "name": "Controller",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Controller/**",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Adopter": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager": [
-
-                ]
-              },
-              "subspecs": [
-                {
-                  "name": "DFU",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/DFU/**"
-                },
-                {
-                  "name": "BXPBCR",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/BXPBCR/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "BXPBD",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/BXPBD/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "BXPC",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/BXPC/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "BXPD",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/BXPD/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "BXPS",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/BXPS/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "BXPT",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/BXPT/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "Pir",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/Pir/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "Tof",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/Tof/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "NormalConnected",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/ManageBleDevicesPage/Model/NormalConnected/**"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "ScanPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/ScanPage/Controller/**",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/ScanPage/Model": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/ScanPage/View": [
-
-                ],
-                "MKGatewayMeteringTwo/Functions/AddDeviceModules": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/ScanPage/Model/**"
-            },
-            {
-              "name": "View",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/ScanPage/View/**",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/ScanPage/Model": [
-
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "ServerForApp",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/ServerForApp/Controller/**",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/ServerForApp/Model": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/ServerForApp/Model/**"
-            }
-          ]
-        },
-        {
-          "name": "SettingPages",
-          "subspecs": [
-            {
-              "name": "MqttParamsListPage",
-              "subspecs": [
-                {
-                  "name": "Controller",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/SettingPages/MqttParamsListPage/Controller/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage/Model": [
-
-                    ],
-                    "MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "Model",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/SettingPages/MqttParamsListPage/Model/**"
-                }
-              ]
-            },
-            {
-              "name": "MqttWifiSettingsPage",
-              "subspecs": [
-                {
-                  "name": "Controller",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/SettingPages/MqttWifiSettingsPage/Controller/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage/Model": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "Model",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/SettingPages/MqttWifiSettingsPage/Model/**"
-                }
-              ]
-            },
-            {
-              "name": "IndicatorSettingsPage",
-              "subspecs": [
-                {
-                  "name": "Controller",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/SettingPages/IndicatorSettingsPage/Controller/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage/Model": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "Model",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/SettingPages/IndicatorSettingsPage/Model/**"
-                }
-              ]
-            },
-            {
-              "name": "SettingPage",
-              "subspecs": [
-                {
-                  "name": "Controller",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/SettingPages/SettingPage/Controller/**",
-                  "dependencies": {
-                    "MKGatewayMeteringTwo/Functions/SettingPages/SettingPage/Model": [
-
-                    ],
-                    "MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage": [
-
-                    ],
-                    "MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage": [
-
-                    ]
-                  }
-                },
-                {
-                  "name": "Model",
-                  "source_files": "MKGatewayMeteringTwo/Classes/Functions/SettingPages/SettingPage/Model/**"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "SyncDevicePage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/SyncDevicePage/Controller/**",
-              "dependencies": {
-                "MKGatewayMeteringTwo/Functions/SyncDevicePage/View": [
-
-                ]
-              }
-            },
-            {
-              "name": "View",
-              "source_files": "MKGatewayMeteringTwo/Classes/Functions/SyncDevicePage/View/**"
-            }
-          ]
-        }
-      ]
+      }
     }
   ]
 }

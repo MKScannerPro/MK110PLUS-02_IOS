@@ -50,11 +50,11 @@
             [self operationFailedBlockWithMsg:@"Read Tx Power Error" block:failedBlock];
             return;
         }
+        if (![self readRssi1m]) {
+            [self operationFailedBlockWithMsg:@"Read RSSI 1M Error" block:failedBlock];
+            return;
+        }
         if (self.isV2) {
-            if (![self readRssi1m]) {
-                [self operationFailedBlockWithMsg:@"Read RSSI 1M Error" block:failedBlock];
-                return;
-            }
             if (![self readConnectable]) {
                 [self operationFailedBlockWithMsg:@"Read Connectable Error" block:failedBlock];
                 return;
@@ -107,11 +107,11 @@
             [self operationFailedBlockWithMsg:@"Config Tx Power Error" block:failedBlock];
             return;
         }
+        if (![self configRssi1m]) {
+            [self operationFailedBlockWithMsg:@"Config RSSI 1M Error" block:failedBlock];
+            return;
+        }
         if (self.isV2) {
-            if (![self configRssi1m]) {
-                [self operationFailedBlockWithMsg:@"Config RSSI 1M Error" block:failedBlock];
-                return;
-            }
             if (![self configConnectable]) {
                 [self operationFailedBlockWithMsg:@"Config Connectable Error" block:failedBlock];
                 return;

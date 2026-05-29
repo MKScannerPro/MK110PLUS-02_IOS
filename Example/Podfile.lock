@@ -10,91 +10,85 @@ PODS:
   - Masonry (1.1.0)
   - MJRefresh (3.7.9)
   - MKBaseBleModule (1.1.4)
-  - MKBaseModuleLibrary (2.2.6):
+  - MKBaseModuleLibrary (2.2.7):
     - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Base (= 2.2.6)
-    - MKBaseModuleLibrary/Category (= 2.2.6)
-    - MKBaseModuleLibrary/Defines (= 2.2.6)
-    - MKBaseModuleLibrary/Tools (= 2.2.6)
+    - MKBaseModuleLibrary/Base (= 2.2.7)
+    - MKBaseModuleLibrary/Category (= 2.2.7)
+    - MKBaseModuleLibrary/Defines (= 2.2.7)
+    - MKBaseModuleLibrary/Tools (= 2.2.7)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base (2.2.6):
+  - MKBaseModuleLibrary/Base (2.2.7):
     - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Base/Controller (= 2.2.6)
-    - MKBaseModuleLibrary/Base/MKBaseCell (= 2.2.6)
-    - MKBaseModuleLibrary/Base/NavigationController (= 2.2.6)
-    - MKBaseModuleLibrary/Base/View (= 2.2.6)
+    - MKBaseModuleLibrary/Base/Controller (= 2.2.7)
+    - MKBaseModuleLibrary/Base/MKBaseCell (= 2.2.7)
+    - MKBaseModuleLibrary/Base/NavigationController (= 2.2.7)
+    - MKBaseModuleLibrary/Base/View (= 2.2.7)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/Controller (2.2.6):
+  - MKBaseModuleLibrary/Base/Controller (2.2.7):
     - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base/View/NavigationBar
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/MKBaseCell (2.2.6):
-    - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Category
-    - MKBaseModuleLibrary/Defines
-    - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/NavigationController (2.2.6):
+  - MKBaseModuleLibrary/Base/MKBaseCell (2.2.7):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/View (2.2.6):
-    - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Base/View/CollectionView (= 2.2.6)
-    - MKBaseModuleLibrary/Base/View/TableView (= 2.2.6)
-    - MKBaseModuleLibrary/Category
-    - MKBaseModuleLibrary/Defines
-    - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/View/CollectionView (2.2.6):
+  - MKBaseModuleLibrary/Base/NavigationController (2.2.7):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/View/TableView (2.2.6):
+  - MKBaseModuleLibrary/Base/View (2.2.7):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base/View/CollectionView (= 2.2.7)
+    - MKBaseModuleLibrary/Base/View/NavigationBar (= 2.2.7)
+    - MKBaseModuleLibrary/Base/View/TableView (= 2.2.7)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View/CollectionView (2.2.7):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Category (2.2.6):
+  - MKBaseModuleLibrary/Base/View/NavigationBar (2.2.7):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View/TableView (2.2.7):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Category (2.2.7):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
     - MKBaseModuleLibrary/Tools/MKClassInfo
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Defines (2.2.6):
+  - MKBaseModuleLibrary/Defines (2.2.7):
     - Masonry (~> 1.1)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Tools (2.2.6):
+  - MKBaseModuleLibrary/Tools (2.2.7):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
-    - MKBaseModuleLibrary/Tools/MKClassInfo (= 2.2.6)
-    - MKBaseModuleLibrary/Tools/MKExcelManager (= 2.2.6)
+    - MKBaseModuleLibrary/Tools/MKClassInfo (= 2.2.7)
+    - MKBaseModuleLibrary/Tools/MKExcelManager (= 2.2.7)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Tools/MKClassInfo (2.2.6):
+  - MKBaseModuleLibrary/Tools/MKClassInfo (2.2.7):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Tools/MKExcelManager (2.2.6):
+  - MKBaseModuleLibrary/Tools/MKExcelManager (2.2.7):
     - libxlsxwriter (~> 1.1.7)
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
     - SSZipArchive (~> 2.4.0)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
   - MKBaseMQTTModule (0.0.9):
     - MKBaseMQTTModule/MQTT (= 0.0.9)
     - MKBaseMQTTModule/MQTTClient (= 0.0.9)
@@ -460,6 +454,8 @@ PODS:
     - MKBaseModuleLibrary
     - MKCustomUIModule/View/MKTextField
   - MKGatewayMeteringTwo (0.0.1):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
     - MKGatewayMeteringTwo/CTMediator (= 0.0.1)
     - MKGatewayMeteringTwo/DatabaseManager (= 0.0.1)
     - MKGatewayMeteringTwo/DeviceModel (= 0.0.1)
@@ -468,954 +464,29 @@ PODS:
     - MKGatewayMeteringTwo/ScannerModuleManager (= 0.0.1)
     - MKGatewayMeteringTwo/SDK (= 0.0.1)
     - MKGatewayMeteringTwo/Target (= 0.0.1)
+    - MKScannerCommonModule
+    - MLInputDodger
   - MKGatewayMeteringTwo/CTMediator (0.0.1):
     - CTMediator
     - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKScannerCommonModule
+    - MLInputDodger
   - MKGatewayMeteringTwo/DatabaseManager (0.0.1):
     - FMDB
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
     - MKGatewayMeteringTwo/DeviceModel
+    - MKGatewayMeteringTwo/SDK
+    - MKScannerCommonModule
+    - MLInputDodger
   - MKGatewayMeteringTwo/DeviceModel (0.0.1):
     - MKBaseModuleLibrary
-    - MKGatewayMeteringTwo/SDK/MQTT
+    - MKCustomUIModule
+    - MKGatewayMeteringTwo/SDK
+    - MKScannerCommonModule
+    - MLInputDodger
   - MKGatewayMeteringTwo/Functions (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/DeviceDataPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/DeviceListPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/FilterPages (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ScanPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ServerForApp (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SettingPages (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SyncDevicePage (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/ConnectSuccessPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/DeviceParamsListPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage/Model
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/View (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Model
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/View
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/View (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/ConnectSuccessPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/ConnectSuccessPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/ConnectSuccessPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/DeviceParamsListPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleMeteringSettingsPage
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/BleWifiSettingsPage
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/ConnectSuccessPage
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Model
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/AddDeviceModules/ParamsModel (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/DeviceDataPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/DeviceDataPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/DeviceDataPage/View (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/DeviceDataPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/DeviceDataPage/View
-    - MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules
-    - MKGatewayMeteringTwo/Functions/SettingPages
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/DeviceDataPage/View (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/DeviceListPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/DeviceListPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/DeviceListPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/DeviceListPage/View (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/DeviceListPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/DeviceDataPage
-    - MKGatewayMeteringTwo/Functions/DeviceListPage/Model
-    - MKGatewayMeteringTwo/Functions/DeviceListPage/View
-    - MKGatewayMeteringTwo/Functions/ScanPage
-    - MKGatewayMeteringTwo/Functions/ServerForApp
-    - MKGatewayMeteringTwo/Functions/SyncDevicePage
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/DeviceListPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/DeviceListPage/View (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/DeviceListPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/FilterPages (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/FilterPages/RawFilterModels (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/FilterPages/RawFilterModels (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/FilterPages/RawFilterModels
-    - MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/FilterPages/UploadOptionPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Adopter (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Adopter (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Adopter
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPBCR (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPBD (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPC (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPD (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPS (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPT (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/NormalConnected (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/Pir (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/Tof (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPBCR (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPBD (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPC (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPD (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPS (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/BXPT (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/NormalConnected (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/Pir (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/Tof (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Manager
-    - MKGatewayMeteringTwo/Functions/ManageBleDevicesPage/Model/DFU
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/PowerMeteringModules (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules/PowerMeteringPage (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/PowerMeteringModules/PowerMeteringPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules/PowerMeteringPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules/PowerMeteringPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/PowerMeteringModules/PowerMeteringPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules/MeteringParamsPage
-    - MKGatewayMeteringTwo/Functions/PowerMeteringModules/PowerMeteringPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/PowerMeteringModules/PowerMeteringPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ScanPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ScanPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ScanPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ScanPage/View (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ScanPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/AddDeviceModules
-    - MKGatewayMeteringTwo/Functions/ScanPage/Model
-    - MKGatewayMeteringTwo/Functions/ScanPage/View
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ScanPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ScanPage/View (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ScanPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ServerForApp (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ServerForApp/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/ServerForApp/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ServerForApp/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/ServerForApp/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/ServerForApp/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SettingPages/SettingPage (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage/Model
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/MqttWifiSettingsPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/SettingPage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SettingPages/SettingPage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SettingPages/SettingPage/Model (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/SettingPage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SettingPages/IndicatorSettingsPage
-    - MKGatewayMeteringTwo/Functions/SettingPages/MqttParamsListPage
-    - MKGatewayMeteringTwo/Functions/SettingPages/SettingPage/Model
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SettingPages/SettingPage/Model (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SyncDevicePage (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SyncDevicePage/Controller (= 0.0.1)
-    - MKGatewayMeteringTwo/Functions/SyncDevicePage/View (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SyncDevicePage/Controller (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKGatewayMeteringTwo/CTMediator
-    - MKGatewayMeteringTwo/DatabaseManager
-    - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/Functions/SyncDevicePage/View
-    - MKGatewayMeteringTwo/LoginManager
-    - MKGatewayMeteringTwo/ScannerModuleManager
-    - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/Functions/SyncDevicePage/View (0.0.1):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKGatewayMeteringTwo/CTMediator
@@ -1427,27 +498,30 @@ PODS:
     - MKScannerCommonModule
     - MLInputDodger
   - MKGatewayMeteringTwo/LoginManager (0.0.1):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
     - MKIotCloudManager
-  - MKGatewayMeteringTwo/ScannerModuleManager (0.0.1):
-    - MKGatewayMeteringTwo/SDK/MQTT
     - MKScannerCommonModule
+    - MLInputDodger
+  - MKGatewayMeteringTwo/ScannerModuleManager (0.0.1):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKGatewayMeteringTwo/SDK
+    - MKScannerCommonModule
+    - MLInputDodger
   - MKGatewayMeteringTwo/SDK (0.0.1):
-    - MKGatewayMeteringTwo/SDK/BLE (= 0.0.1)
-    - MKGatewayMeteringTwo/SDK/MQTT (= 0.0.1)
-  - MKGatewayMeteringTwo/SDK/BLE (0.0.1):
     - MKBaseBleModule
-  - MKGatewayMeteringTwo/SDK/MQTT (0.0.1):
-    - MKGatewayMeteringTwo/SDK/MQTT/Manager (= 0.0.1)
-    - MKGatewayMeteringTwo/SDK/MQTT/SDK (= 0.0.1)
-  - MKGatewayMeteringTwo/SDK/MQTT/Manager (0.0.1):
     - MKBaseModuleLibrary
     - MKBaseMQTTModule
-  - MKGatewayMeteringTwo/SDK/MQTT/SDK (0.0.1):
-    - MKBaseModuleLibrary
-    - MKGatewayMeteringTwo/SDK/MQTT/Manager
+    - MKCustomUIModule
+    - MKScannerCommonModule
+    - MLInputDodger
   - MKGatewayMeteringTwo/Target (0.0.1):
     - MKBaseModuleLibrary
+    - MKCustomUIModule
     - MKGatewayMeteringTwo/Functions
+    - MKScannerCommonModule
+    - MLInputDodger
   - MKIotCloudManager (0.0.12):
     - MKIotCloudManager/SDK (= 0.0.12)
     - MKIotCloudManager/View (= 0.0.12)
@@ -1472,95 +546,95 @@ PODS:
   - MKIotCloudManager/View/ExitAccountAlertView (0.0.12):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule (0.1.5):
-    - MKScannerCommonModule/BleModule (= 0.1.5)
-    - MKScannerCommonModule/DeviceModel (= 0.1.5)
-    - MKScannerCommonModule/Expand (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule (= 0.1.5)
-  - MKScannerCommonModule/BleModule (0.1.5):
+  - MKScannerCommonModule (0.1.7):
+    - MKScannerCommonModule/BleModule (= 0.1.7)
+    - MKScannerCommonModule/DeviceModel (= 0.1.7)
+    - MKScannerCommonModule/Expand (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule (= 0.1.7)
+  - MKScannerCommonModule/BleModule (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-    - MKScannerCommonModule/BleModule/BaseController (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages (= 0.1.5)
+    - MKScannerCommonModule/BleModule/BaseController (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages (= 0.1.7)
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/BaseController (0.1.5):
+  - MKScannerCommonModule/BleModule/BaseController (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages (0.1.5):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKScannerCommonModule/BleModule/BaseController
-    - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage (= 0.1.5)
-    - MKScannerCommonModule/Expand
-    - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
-    - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage (= 0.1.7)
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage/Controller (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage (0.1.7):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKScannerCommonModule/BleModule/BaseController
+    - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage/Protocol (= 0.1.7)
+    - MKScannerCommonModule/Expand
+    - MLInputDodger
+  - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage/Protocol
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage/Protocol (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/AdvBeaconPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
-    - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Model (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Model (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Controller (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Protocol
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Model (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Model (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Protocol (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/BleModule/Pages/DeviceInfoPage/Model
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
-    - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/Protocol (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/View (= 0.1.5)
+    - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/Protocol (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/View (= 0.1.7)
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/Controller (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
@@ -1568,70 +642,70 @@ PODS:
     - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/View
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/Protocol (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/View (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/NearbyWifiPage/View (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
-    - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage/Controller (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage/Controller (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage/Protocol (= 0.1.7)
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage/Controller (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage/Protocol
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage/Protocol (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/NTPTimezonePage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
-    - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage/Controller (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage/Protocol
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage/Protocol (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/ScannerFilterPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
-    - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/Controller (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/Protocol (= 0.1.5)
-    - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/View (= 0.1.5)
+    - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/Controller (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/Protocol (= 0.1.7)
+    - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/View (= 0.1.7)
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/Controller (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
@@ -1639,344 +713,344 @@ PODS:
     - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/View
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/Protocol (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/View (0.1.5):
+  - MKScannerCommonModule/BleModule/Pages/ServerForDevicePage/View (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/BleModule/BaseController
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/DeviceModel (0.1.5):
+  - MKScannerCommonModule/DeviceModel (0.1.7):
     - MKBaseModuleLibrary
-  - MKScannerCommonModule/Expand (0.1.5):
-    - MKScannerCommonModule/Expand/ExcelManager (= 0.1.5)
-    - MKScannerCommonModule/Expand/ImportServerPage (= 0.1.5)
-    - MKScannerCommonModule/Expand/View (= 0.1.5)
-  - MKScannerCommonModule/Expand/ExcelManager (0.1.5):
+  - MKScannerCommonModule/Expand (0.1.7):
+    - MKScannerCommonModule/Expand/ExcelManager (= 0.1.7)
+    - MKScannerCommonModule/Expand/ImportServerPage (= 0.1.7)
+    - MKScannerCommonModule/Expand/View (= 0.1.7)
+  - MKScannerCommonModule/Expand/ExcelManager (0.1.7):
     - libxlsxwriter
     - MKBaseModuleLibrary
     - SSZipArchive
-  - MKScannerCommonModule/Expand/ImportServerPage (0.1.5):
-    - MKScannerCommonModule/Expand/ImportServerPage/Controller (= 0.1.5)
-  - MKScannerCommonModule/Expand/ImportServerPage/Controller (0.1.5):
+  - MKScannerCommonModule/Expand/ImportServerPage (0.1.7):
+    - MKScannerCommonModule/Expand/ImportServerPage/Controller (= 0.1.7)
+  - MKScannerCommonModule/Expand/ImportServerPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View (0.1.5):
+  - MKScannerCommonModule/Expand/View (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-    - MKScannerCommonModule/Expand/View/AddDeviceView (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/AdvNormalCell (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/AdvTriggerCell (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/AdvTriggerTwoStateCell (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/AlertView (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/BleWifiSettingsCertCell (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/ButtonFirmwareCell (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/BXPAdvParamsCell (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/BXPButtonAccHeaderView (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/EasyShowView (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/FilterCell (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/HistoricalTHDataHeaderView (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/ManagerBleDeviceView (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/PressEventCountCell (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/RemoteReminderCell (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/ServerForAppView (= 0.1.5)
-    - MKScannerCommonModule/Expand/View/UserCredentialsView (= 0.1.5)
-  - MKScannerCommonModule/Expand/View/AddDeviceView (0.1.5):
+    - MKScannerCommonModule/Expand/View/AddDeviceView (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/AdvNormalCell (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/AdvTriggerCell (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/AdvTriggerTwoStateCell (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/AlertView (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/BleWifiSettingsCertCell (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/ButtonFirmwareCell (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/BXPAdvParamsCell (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/BXPButtonAccHeaderView (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/EasyShowView (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/FilterCell (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/HistoricalTHDataHeaderView (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/ManagerBleDeviceView (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/PressEventCountCell (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/RemoteReminderCell (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/ServerForAppView (= 0.1.7)
+    - MKScannerCommonModule/Expand/View/UserCredentialsView (= 0.1.7)
+  - MKScannerCommonModule/Expand/View/AddDeviceView (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/AdvNormalCell (0.1.5):
+  - MKScannerCommonModule/Expand/View/AdvNormalCell (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/AdvTriggerCell (0.1.5):
+  - MKScannerCommonModule/Expand/View/AdvTriggerCell (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/AdvTriggerTwoStateCell (0.1.5):
+  - MKScannerCommonModule/Expand/View/AdvTriggerTwoStateCell (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/AlertView (0.1.5):
+  - MKScannerCommonModule/Expand/View/AlertView (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/BleWifiSettingsCertCell (0.1.5):
+  - MKScannerCommonModule/Expand/View/BleWifiSettingsCertCell (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/ButtonFirmwareCell (0.1.5):
+  - MKScannerCommonModule/Expand/View/ButtonFirmwareCell (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/BXPAdvParamsCell (0.1.5):
+  - MKScannerCommonModule/Expand/View/BXPAdvParamsCell (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/BXPButtonAccHeaderView (0.1.5):
+  - MKScannerCommonModule/Expand/View/BXPButtonAccHeaderView (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/EasyShowView (0.1.5):
+  - MKScannerCommonModule/Expand/View/EasyShowView (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/FilterCell (0.1.5):
+  - MKScannerCommonModule/Expand/View/FilterCell (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/HistoricalTHDataHeaderView (0.1.5):
+  - MKScannerCommonModule/Expand/View/HistoricalTHDataHeaderView (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/ManagerBleDeviceView (0.1.5):
+  - MKScannerCommonModule/Expand/View/ManagerBleDeviceView (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/PressEventCountCell (0.1.5):
+  - MKScannerCommonModule/Expand/View/PressEventCountCell (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/RemoteReminderCell (0.1.5):
+  - MKScannerCommonModule/Expand/View/RemoteReminderCell (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/ServerForAppView (0.1.5):
+  - MKScannerCommonModule/Expand/View/ServerForAppView (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/Expand/View/UserCredentialsView (0.1.5):
+  - MKScannerCommonModule/Expand/View/UserCredentialsView (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKScannerCommonModule/MQTTModule (0.1.5):
+  - MKScannerCommonModule/MQTTModule (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
-    - MKScannerCommonModule/MQTTModule/BaseController (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Manager (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/BaseController (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Manager (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/BaseController (0.1.5):
+  - MKScannerCommonModule/MQTTModule/BaseController (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/Manager
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Manager (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Manager (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages (0.1.5):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKScannerCommonModule/Expand
-    - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings (= 0.1.5)
-    - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage (0.1.7):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+    - MKScannerCommonModule/Expand
+    - MKScannerCommonModule/MQTTModule/BaseController
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage/Protocol (= 0.1.7)
+    - MLInputDodger
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/DataUploadIntervalPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/DuplicateDataFilterPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByAdvNamePage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByBeaconPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByButtonPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByMacPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -1986,15 +1060,15 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByNanoBeaconPage
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByOtherPage
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByPirPage
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2011,7 +1085,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByRawDataPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2027,176 +1101,176 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTagPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTLMPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByTofPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByUIDPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/FilterByURLPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Filter/UploadDataOptionPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Model (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Model (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2205,7 +1279,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Model (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Model (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2213,7 +1287,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/CRPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2222,17 +1296,17 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/Protocol (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/View (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/Protocol (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/View (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2241,39 +1315,39 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/View
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/View (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBCR/EventAlarmPage/View (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Model (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Model (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2281,14 +1355,14 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Model (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Model (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2296,26 +1370,26 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPBD/BXPButton/Model
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2324,7 +1398,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/CPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2332,16 +1406,16 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2349,32 +1423,32 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPC/HistoricalTHDataPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2382,24 +1456,24 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2408,7 +1482,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/DPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2416,28 +1490,28 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPD/AccParamsPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/Protocol (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/View (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/Protocol (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/View (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2446,30 +1520,30 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/View
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/View (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage/View (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2477,23 +1551,23 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2501,14 +1575,14 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2516,12 +1590,12 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/AdvParamsPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HallCountPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Model (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Model (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2532,7 +1606,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Model (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Model (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2542,7 +1616,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/HistoricalTHDataPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2553,26 +1627,26 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPS/SPage/Model
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2580,23 +1654,23 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2604,25 +1678,25 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/AccParamsPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2632,7 +1706,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/TPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2641,27 +1715,27 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/BXPT/MotionEventPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2669,26 +1743,26 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/AdvParamsPage
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2699,7 +1773,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/PirPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2709,16 +1783,16 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2726,23 +1800,23 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorDataPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2750,34 +1824,34 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Pir/SensorParamsPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2785,23 +1859,23 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2809,23 +1883,23 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2833,14 +1907,14 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2848,11 +1922,11 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/AdvParamsPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorDataPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage/Protocol (= 0.1.7)
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2863,7 +1937,7 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/TofPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -2873,144 +1947,144 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/BleDevicePage/Tof/SensorParamsPage
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/AccDataPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1 (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2 (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1 (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2 (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1 (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1 (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V1/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2 (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2 (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/ButtonDFUPage/V2/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPCAdvParamsPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPDAdvParamsPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Model (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Model (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -3018,28 +2092,28 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Model
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Model (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Model (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/BXPSReminderPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/Protocol (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/View (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/Protocol (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/View (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -3047,49 +2121,49 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/View
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/View (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/NormalConnectedPage/View (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RealTimeTHDataPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Model (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Model (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -3097,158 +2171,158 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Model
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Model (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Model (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/RemoteReminderPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/ManageBleModules/CommonPage/THDataSampleRatePage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/AdvBeaconPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/CommunicatePage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/DataReportPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Model (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Model (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Model (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Model (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/DeviceInfoPage/Model
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/Protocol (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/View (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/Protocol (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/View (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -3256,112 +2330,112 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/View
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/View (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/MqttServerPage/View (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/NetworkStatusPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/OTAPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage/Protocol (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage/Protocol (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage/Protocol
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/ReconnectTimePage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/Protocol (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/View (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/Protocol (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/View (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -3369,29 +2443,29 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/View
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/View (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/ResetByButtonPage/View (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/Controller (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/Protocol (= 0.1.5)
-    - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/View (= 0.1.5)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/Controller (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/Protocol (= 0.1.7)
+    - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/View (= 0.1.7)
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/Controller (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/Controller (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -3400,14 +2474,14 @@ PODS:
     - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/Protocol
     - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/View
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/Protocol (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/Protocol (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
     - MKScannerCommonModule/MQTTModule/BaseController
     - MKScannerCommonModule/MQTTModule/Pages/Settings/NTPServerPage
     - MLInputDodger
-  - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/View (0.1.5):
+  - MKScannerCommonModule/MQTTModule/Pages/Settings/SystemTimePage/View (0.1.7):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKScannerCommonModule/Expand
@@ -3417,7 +2491,6 @@ PODS:
   - MLInputDodger (1.5.2)
   - SSZipArchive (2.4.3)
   - Toast (4.1.1)
-  - WRNavigationBar (1.4.0)
 
 DEPENDENCIES:
   - MKGatewayMeteringTwo (from `../`)
@@ -3440,7 +2513,6 @@ SPEC REPOS:
     - MLInputDodger
     - SSZipArchive
     - Toast
-    - WRNavigationBar
 
 EXTERNAL SOURCES:
   MKGatewayMeteringTwo:
@@ -3454,16 +2526,15 @@ SPEC CHECKSUMS:
   Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
-  MKBaseModuleLibrary: 42c50100661a5b394e396fbffb402350786dbc55
+  MKBaseModuleLibrary: b5196f9bf0ddfe4beee6395183c3f616cd996ffd
   MKBaseMQTTModule: 6a934ccf507e0eb807ef8f8a74dacd5d60216834
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
-  MKGatewayMeteringTwo: c08061f8417263f646351f29e7c02c8c2a179f98
+  MKGatewayMeteringTwo: 919c4d038981bb8dce36852d86902fac2a287ce6
   MKIotCloudManager: 241bd4bb7fae48e6b031c69a40c26637aabe67be
-  MKScannerCommonModule: 9e67d535d97725c13742acb46527b5e13fa9dfbe
+  MKScannerCommonModule: 6646970600904a35734c8ba6e1be4ccbd0cf0f98
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
-  WRNavigationBar: 10bfdf96addf14d640d07c2ef08a029c18d8af10
 
 PODFILE CHECKSUM: 0c7c978d0b82986360be0878bb04ad01dfb798cc
 

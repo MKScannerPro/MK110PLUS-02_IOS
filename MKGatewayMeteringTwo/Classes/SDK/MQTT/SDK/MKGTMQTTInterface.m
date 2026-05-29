@@ -3038,7 +3038,8 @@
             @"minor":@(protocol.minor),
             @"uuid":SafeStr(protocol.uuid),
             @"adv_interval":@(protocol.advInterval),
-            @"tx_power":@(protocol.txPower)
+            @"tx_power":@(protocol.txPower),
+            @"rssi_1m":@(protocol.rssi1m),
         },
     };
     [[MKGTMQTTDataManager shared] sendData:data
@@ -3075,7 +3076,7 @@
             @"uuid":SafeStr(protocol.uuid),
             @"adv_interval":@(protocol.advInterval),
             @"tx_power":@(protocol.txPower),
-            @"rssi_1m":@(protocol.rssi1M),
+            @"rssi_1m":@(protocol.rssi1m),
             @"connectable":(protocol.connectable ? @(1) : @(0))
         },
     };
@@ -6846,6 +6847,9 @@
         if (protocol.advInterval < 1 || protocol.advInterval > 100 || protocol.txPower < 0 || protocol.txPower > 15) {
             return NO;
         }
+        if (protocol.rssi1m < -100 || protocol.rssi1m > 0) {
+            return NO;
+        }
     }
     return YES;
 }
@@ -6864,7 +6868,7 @@
         if (protocol.advInterval < 1 || protocol.advInterval > 100 || protocol.txPower < 0 || protocol.txPower > 15) {
             return NO;
         }
-        if (protocol.rssi1M < -100 || protocol.rssi1M > 0) {
+        if (protocol.rssi1m < -100 || protocol.rssi1m > 0) {
             return NO;
         }
     }
