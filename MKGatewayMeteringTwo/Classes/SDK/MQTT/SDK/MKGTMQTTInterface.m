@@ -1252,7 +1252,6 @@
     
     if (protocol.isV2) {
         [params setObject:(protocol.adv_data ? @(1) : @(0)) forKey:@"adv_data"];
-        [params setObject:(protocol.parse_adv_data ? @(1) : @(0)) forKey:@"parse_adv_data"];
     }else {
         [params setObject:(protocol.rawData_advertising ? @(1) : @(0)) forKey:@"adv_data"];
         [params setObject:(protocol.rawData_response ? @(1) : @(0)) forKey:@"rsp_data"];
@@ -2705,6 +2704,121 @@
                                failedBlock:failedBlock];
 }
 
++ (void)gt_readDataParsingSettingWithMacAddress:(NSString *)macAddress
+                                          topic:(NSString *)topic
+                                       sucBlock:(void (^)(id returnData))sucBlock
+                                    failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(2065),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+    };
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskReadDataParsingSettingOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
++ (void)gt_configDataParsingSetting:(id <mk_gt_dataParsingSettingProtocol>)protocol
+                         macAddress:(NSString *)macAddress
+                              topic:(NSString *)topic
+                           sucBlock:(void (^)(id returnData))sucBlock
+                        failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    if (![protocol conformsToProtocol:@protocol(mk_gt_dataParsingSettingProtocol)]) {
+        [self operationFailedBlockWithMsg:@"Params Error" failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(1065),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+        @"data":@{
+            @"iBeacon_switch":(protocol.iBeacon ? @(1) : @(0)),
+            @"eddystone_uid_switch":(protocol.uid ? @(1) : @(0)),
+            @"eddystone_tlm_switch":(protocol.tlm ? @(1) : @(0)),
+            @"eddystone_url_switch":(protocol.url ? @(1) : @(0)),
+            @"bxp_acc_switch":(protocol.acc ? @(1) : @(0)),
+            @"bxp_th_switch":(protocol.th ? @(1) : @(0)),
+            @"bxp_devinfo_switch":(protocol.deviceInfo ? @(1) : @(0)),
+            @"bxp_button_switch":(protocol.button ? @(1) : @(0)),
+            @"bxp_tag&sensor_switch":(protocol.sensor ? @(1) : @(0)),
+            @"mk_pir_switch":(protocol.pir ? @(1) : @(0)),
+            @"mk_tof_switch":(protocol.tof ? @(1) : @(0)),
+            @"nanobeacon_info_switch":(protocol.nanoBeacon ? @(1) : @(0)),
+        },
+    };
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskConfigDataParsingSettingOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
++ (void)gt_readBleScanModeWithMacAddress:(NSString *)macAddress
+                                   topic:(NSString *)topic
+                                sucBlock:(void (^)(id returnData))sucBlock
+                             failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(2066),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+    };
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskReadBleScanModeOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
++ (void)gt_configBleScanMode:(mk_gt_bleScanMode)mode
+                  macAddress:(NSString *)macAddress
+                       topic:(NSString *)topic
+                    sucBlock:(void (^)(id returnData))sucBlock
+                 failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(1066),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+        @"data":@{
+            @"scan_mode":@(mode),
+        }
+    };
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskConfigBleScanModeOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
 #pragma mark *********************  BXP-B-D  ************************
 
 + (void)gt_readBXPButtonConnectedDeviceInfoWithBleMacAddress:(NSString *)bleMacAddress
@@ -3039,7 +3153,6 @@
             @"uuid":SafeStr(protocol.uuid),
             @"adv_interval":@(protocol.advInterval),
             @"tx_power":@(protocol.txPower),
-            @"rssi_1m":@(protocol.rssi1m),
         },
     };
     [[MKGTMQTTDataManager shared] sendData:data
@@ -3076,7 +3189,6 @@
             @"uuid":SafeStr(protocol.uuid),
             @"adv_interval":@(protocol.advInterval),
             @"tx_power":@(protocol.txPower),
-            @"rssi_1m":@(protocol.rssi1m),
             @"connectable":(protocol.connectable ? @(1) : @(0))
         },
     };
@@ -3355,6 +3467,72 @@
                                      topic:topic
                                 macAddress:macAddress
                                     taskID:mk_gt_server_taskBxpBtnConfigAdvParamsOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
++ (void)gt_bxpBtnReadBatteryAdvModeWithBleMac:(NSString *)bleMacAddress
+                                   macAddress:(NSString *)macAddress
+                                        topic:(NSString *)topic
+                                     sucBlock:(void (^)(id returnData))sucBlock
+                                  failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    if (!ValidStr(bleMacAddress) || bleMacAddress.length != 12 || ![bleMacAddress regularExpressions:isHexadecimal]) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(1124),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+        @"data":@{
+            @"mac":bleMacAddress,
+        }
+    };
+    
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskBxpBtnReadBatteryAdvModeOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
++ (void)gt_bxpBtnConfigBatteryAdvMode:(NSInteger)mode
+                               bleMac:(NSString *)bleMacAddress
+                           macAddress:(NSString *)macAddress
+                                topic:(NSString *)topic
+                             sucBlock:(void (^)(id returnData))sucBlock
+                          failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    if (!ValidStr(bleMacAddress) || bleMacAddress.length != 12 || ![bleMacAddress regularExpressions:isHexadecimal]) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(1126),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+        @"data":@{
+            @"mac":bleMacAddress,
+            @"batt_adv_mode":@(mode)
+        }
+    };
+    
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskBxpBtnConfigBatteryAdvModeOperation
                                   sucBlock:sucBlock
                                failedBlock:failedBlock];
 }
@@ -3837,6 +4015,72 @@
                                      topic:topic
                                 macAddress:macAddress
                                     taskID:mk_gt_server_taskBxpBtnCRConfigAdvParamsOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
++ (void)gt_bxpBtnCRReadBatteryAdvModeWithBleMac:(NSString *)bleMacAddress
+                                     macAddress:(NSString *)macAddress
+                                          topic:(NSString *)topic
+                                       sucBlock:(void (^)(id returnData))sucBlock
+                                    failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    if (!ValidStr(bleMacAddress) || bleMacAddress.length != 12 || ![bleMacAddress regularExpressions:isHexadecimal]) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(1178),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+        @"data":@{
+            @"mac":bleMacAddress,
+        }
+    };
+    
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskBxpBtnCRReadBatteryAdvModeOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
++ (void)gt_bxpBtnCRConfigBatteryAdvMode:(NSInteger)mode
+                                 bleMac:(NSString *)bleMacAddress
+                             macAddress:(NSString *)macAddress
+                                  topic:(NSString *)topic
+                               sucBlock:(void (^)(id returnData))sucBlock
+                            failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    if (!ValidStr(bleMacAddress) || bleMacAddress.length != 12 || ![bleMacAddress regularExpressions:isHexadecimal]) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(1180),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+        @"data":@{
+            @"mac":bleMacAddress,
+            @"batt_adv_mode":@(mode)
+        }
+    };
+    
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskBxpBtnCRConfigBatteryAdvModeOperation
                                   sucBlock:sucBlock
                                failedBlock:failedBlock];
 }
@@ -5613,6 +5857,72 @@
                                failedBlock:failedBlock];
 }
 
++ (void)gt_readBXPSBatteryAdvModeWithBleMac:(NSString *)bleMacAddress
+                                 macAddress:(NSString *)macAddress
+                                      topic:(NSString *)topic
+                                   sucBlock:(void (^)(id returnData))sucBlock
+                                failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    if (!ValidStr(bleMacAddress) || bleMacAddress.length != 12 || ![bleMacAddress regularExpressions:isHexadecimal]) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(1535),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+        @"data":@{
+            @"mac":bleMacAddress,
+        }
+    };
+    
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskReadBXPSBatteryAdvModeOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
++ (void)gt_configBXPSBatteryAdvMode:(NSInteger)mode
+                             bleMac:(NSString *)bleMacAddress
+                         macAddress:(NSString *)macAddress
+                              topic:(NSString *)topic
+                           sucBlock:(void (^)(id returnData))sucBlock
+                        failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    if (!ValidStr(bleMacAddress) || bleMacAddress.length != 12 || ![bleMacAddress regularExpressions:isHexadecimal]) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(1537),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+        @"data":@{
+            @"mac":bleMacAddress,
+            @"batt_adv_mode":@(mode)
+        }
+    };
+    
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskConfigBXPSBatteryAdvModeOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
 #pragma mark *********************  MK Pir  ************************
 
 + (void)gt_connectMKPirWithPassword:(NSString *)password
@@ -6847,9 +7157,6 @@
         if (protocol.advInterval < 1 || protocol.advInterval > 100 || protocol.txPower < 0 || protocol.txPower > 15) {
             return NO;
         }
-        if (protocol.rssi1m < -100 || protocol.rssi1m > 0) {
-            return NO;
-        }
     }
     return YES;
 }
@@ -6866,9 +7173,6 @@
             return NO;
         }
         if (protocol.advInterval < 1 || protocol.advInterval > 100 || protocol.txPower < 0 || protocol.txPower > 15) {
-            return NO;
-        }
-        if (protocol.rssi1m < -100 || protocol.rssi1m > 0) {
             return NO;
         }
     }

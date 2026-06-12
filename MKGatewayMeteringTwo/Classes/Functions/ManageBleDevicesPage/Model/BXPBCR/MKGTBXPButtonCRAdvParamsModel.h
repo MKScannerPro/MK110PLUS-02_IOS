@@ -14,13 +14,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface MKGTBXPButtonCRAdvParamsModel : NSObject<MKScannerBXPCAdvParamsProtocol>
 
-- (void)readAdvParamsWithSucBlock:(void (^)(NSArray *dataList))sucBlock
-                      failedBlock:(void (^)(NSError *error))failedBlock;
-
-- (void)configAdvParams:(NSDictionary *)params
-               sucBlock:(void (^)(void))sucBlock
-            failedBlock:(void (^)(NSError *error))failedBlock;
-
 @end
 
 NS_ASSUME_NONNULL_END

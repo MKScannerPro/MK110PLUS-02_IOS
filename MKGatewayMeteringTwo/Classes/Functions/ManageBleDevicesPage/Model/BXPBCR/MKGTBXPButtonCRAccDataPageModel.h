@@ -19,11 +19,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, copy)void (^receiveAccDataBlock)(NSString *xAxis, NSString *yAxis, NSString *zAxis);
 
-/// 监听Acc数据
-- (void)notifyAccData:(BOOL)isOn
-             sucBlock:(void (^)(void))sucBlock
-          failedBlock:(void (^)(NSError *error))failedBlock;
-
 @end
 
 NS_ASSUME_NONNULL_END

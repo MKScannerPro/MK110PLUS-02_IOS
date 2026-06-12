@@ -60,9 +60,6 @@
       "name": "DeviceModel",
       "source_files": "MKGatewayMeteringTwo/Classes/DeviceModel/**/*.{h,m}",
       "dependencies": {
-        "MKBaseModuleLibrary": [
-
-        ],
         "MKGatewayMeteringTwo/SDK": [
 
         ]
@@ -72,9 +69,6 @@
       "name": "DatabaseManager",
       "source_files": "MKGatewayMeteringTwo/Classes/DatabaseManager/**/*.{h,m}",
       "dependencies": {
-        "MKGatewayMeteringTwo/SDK": [
-
-        ],
         "FMDB": [
 
         ],

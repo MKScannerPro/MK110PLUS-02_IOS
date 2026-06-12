@@ -30,13 +30,6 @@ NS_ASSUME_NONNULL_BEGIN
 /// V2中有此参数
 @property (nonatomic, assign)BOOL adv_data;
 
-/// V2中有此参数
-@property (nonatomic, assign)BOOL parse_adv_data;
-
-- (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
-
-- (void)configDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
-
 @end
 
 NS_ASSUME_NONNULL_END

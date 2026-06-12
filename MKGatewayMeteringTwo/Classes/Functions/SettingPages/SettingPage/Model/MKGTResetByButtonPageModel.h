@@ -21,12 +21,6 @@ NS_ASSUME_NONNULL_BEGIN
 /// supportDisable=NO   0:Press in 1 minute after powered 1:Press any time
 @property (nonatomic, assign)NSInteger type;
 
-- (void)readDataWithSucBlock:(void (^)(void))sucBlock
-                 failedBlock:(void (^)(NSError *error))failedBlock;
-
-- (void)configDataWithSucBlock:(void (^)(void))sucBlock
-                   failedBlock:(void (^)(NSError *error))failedBlock;
-
 @end
 
 NS_ASSUME_NONNULL_END

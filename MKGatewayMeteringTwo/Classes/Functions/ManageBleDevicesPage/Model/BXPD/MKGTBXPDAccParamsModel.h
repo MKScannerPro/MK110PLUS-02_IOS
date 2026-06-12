@@ -23,10 +23,6 @@ NS_ASSUME_NONNULL_BEGIN
 /// 1x100ms - 2048x100ms
 @property (nonatomic, copy)NSString *sensitivity;
 
-- (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
-
-- (void)configDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
-
 @end
 
 NS_ASSUME_NONNULL_END

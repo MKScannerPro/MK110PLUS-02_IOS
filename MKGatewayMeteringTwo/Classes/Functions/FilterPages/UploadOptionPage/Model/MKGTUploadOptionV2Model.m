@@ -42,6 +42,10 @@
             [self operationFailedBlockWithMsg:@"Read Duplicate Data Filter Error" block:failedBlock];
             return;
         }
+        if (![self readScanMode]) {
+            [self operationFailedBlockWithMsg:@"Read Scan Mode Error" block:failedBlock];
+            return;
+        }
         moko_dispatch_main_safe(^{
             if (sucBlock) {
                 sucBlock();
@@ -66,6 +70,10 @@
         }
         if (![self configDuplicateDataFilter]) {
             [self operationFailedBlockWithMsg:@"Config Duplicate Data Filter Error" block:failedBlock];
+            return;
+        }
+        if (![self configScanMode]) {
+            [self operationFailedBlockWithMsg:@"Config Scan Mode Error" block:failedBlock];
             return;
         }
         moko_dispatch_main_safe(^{
@@ -168,6 +176,31 @@
 - (BOOL)configDuplicateDataFilter {
     __block BOOL success = NO;
     [MKGTMQTTInterface gt_configDuplicateDataFilter:self.rule macAddress:[MKScannerDeviceModelManager shared].macAddress topic:[MKScannerDeviceModelManager shared].subscribedTopic sucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)readScanMode {
+    __block BOOL success = NO;
+    [MKGTMQTTInterface gt_readBleScanModeWithMacAddress:[MKScannerDeviceModelManager shared].macAddress topic:[MKScannerDeviceModelManager shared].subscribedTopic sucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        self.scanMode = [returnData[@"data"][@"scan_mode"] integerValue];
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)configScanMode {
+    __block BOOL success = NO;
+    [MKGTMQTTInterface gt_configBleScanMode:self.scanMode macAddress:[MKScannerDeviceModelManager shared].macAddress topic:[MKScannerDeviceModelManager shared].subscribedTopic sucBlock:^(id  _Nonnull returnData) {
         success = YES;
         dispatch_semaphore_signal(self.semaphore);
     } failedBlock:^(NSError * _Nonnull error) {

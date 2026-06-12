@@ -28,7 +28,6 @@
 
 #import "MKScannerPressEventCountCell.h"
 
-#import "MKScannerButtonDfuV1Controller.h"
 #import "MKScannerButtonDfuV2Controller.h"
 #import "MKScannerRemoteReminderController.h"
 #import "MKScannerAccDataController.h"
@@ -330,25 +329,14 @@ MKScannerPressEventCountCellDelegate>
 - (void)mk_scanner_buttonFirmwareCell_buttonAction:(NSInteger)index {
     if (index == 0) {
         //DFU
-        if (self.protocol.isV2) {
-            id <MKScannerButtonDfuV2Protocol>protocol = self.protocol.dfuProtocol2;
-            if (protocol) {
-                protocol.type = 1;
-                MKScannerButtonDfuV2Controller *vc = [[MKScannerButtonDfuV2Controller alloc] initWithProtocol:protocol];
-                [self.navigationController pushViewController:vc animated:YES];
-            } else {
-                [self.view showCentralToast:@"Protocol cannot be empty"];
-            }
-            return;
-        }
-        id <MKScannerButtonDfuV1Protocol>protocol = self.protocol.dfuProtocol1;
+        id <MKScannerButtonDfuV2Protocol>protocol = self.protocol.dfuProtocol2;
         if (protocol) {
-            MKScannerButtonDfuV1Controller *vc = [[MKScannerButtonDfuV1Controller alloc] initWithProtocol:protocol];
+            protocol.type = 1;
+            MKScannerButtonDfuV2Controller *vc = [[MKScannerButtonDfuV2Controller alloc] initWithProtocol:protocol];
             [self.navigationController pushViewController:vc animated:YES];
         } else {
             [self.view showCentralToast:@"Protocol cannot be empty"];
         }
-        return;
     }
 }
 

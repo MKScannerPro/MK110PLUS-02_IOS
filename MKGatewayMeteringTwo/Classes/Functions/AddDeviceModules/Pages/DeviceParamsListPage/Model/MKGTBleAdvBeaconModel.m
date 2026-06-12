@@ -24,6 +24,13 @@
 
 @implementation MKGTBleAdvBeaconModel
 
+- (instancetype)init {
+    if (self = [super init]) {
+        _supportRssi1m = NO;
+    }
+    return self;
+}
+
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     dispatch_async(self.readQueue, ^{
         if (![self readAdvStatus]) {
@@ -50,11 +57,13 @@
             [self operationFailedBlockWithMsg:@"Read Tx Power Error" block:failedBlock];
             return;
         }
-        if (![self readRssi1m]) {
-            [self operationFailedBlockWithMsg:@"Read RSSI 1M Error" block:failedBlock];
-            return;
+        if (self.supportRssi1m) {
+            if (![self readRssi1m]) {
+                [self operationFailedBlockWithMsg:@"Read RSSI 1M Error" block:failedBlock];
+                return;
+            }
         }
-        if (self.isV2) {
+        if (self.supportConnectable) {
             if (![self readConnectable]) {
                 [self operationFailedBlockWithMsg:@"Read Connectable Error" block:failedBlock];
                 return;
@@ -107,11 +116,14 @@
             [self operationFailedBlockWithMsg:@"Config Tx Power Error" block:failedBlock];
             return;
         }
-        if (![self configRssi1m]) {
-            [self operationFailedBlockWithMsg:@"Config RSSI 1M Error" block:failedBlock];
-            return;
+        if (self.supportRssi1m) {
+            if (![self configRssi1m]) {
+                [self operationFailedBlockWithMsg:@"Config RSSI 1M Error" block:failedBlock];
+                return;
+            }
         }
-        if (self.isV2) {
+        
+        if (self.supportConnectable) {
             if (![self configConnectable]) {
                 [self operationFailedBlockWithMsg:@"Config Connectable Error" block:failedBlock];
                 return;

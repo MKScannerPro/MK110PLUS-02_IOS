@@ -21,7 +21,7 @@
 
 - (instancetype)init {
     if (self = [super init]) {
-        _multiples = 100;
+        _isTag = NO;
     }
     return self;
 }

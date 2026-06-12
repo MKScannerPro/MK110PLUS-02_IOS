@@ -33,9 +33,7 @@
 
 - (instancetype)init {
     if (self = [super init]) {
-        _title = [MKScannerDeviceModelManager shared].deviceName;
-        _isV2 = [MKScannerDeviceModelManager shared].isV2;
-        _deviceBleInfo = [MKGTManageBleDevicesManager shared].deviceBleInfo;
+        [self setupParams];
         [self addNotes];
     }
     return self;
@@ -76,12 +74,34 @@
                                      failedBlock:failedBlock];
 }
 
-- (void)readConnectedStatusWithSucBlock:(void (^)(id returnData))sucBlock
-                            failedBlock:(void (^)(NSError *error))failedBlock {
+- (void)readDeviceDatasWithSucBlock:(void (^)(MKScannerBXPButtonReadModel *readModel))sucBlock
+                        failedBlock:(void (^)(NSError *error))failedBlock {
     [MKGTMQTTInterface gt_readBXPButtonConnectedStatusWithBleMacAddress:[MKGTManageBleDevicesManager shared].bleMac
                                                              macAddress:[MKScannerDeviceModelManager shared].macAddress
                                                                   topic:[MKScannerDeviceModelManager shared].subscribedTopic
-                                                               sucBlock:sucBlock
+                                                               sucBlock:^(id  _Nonnull returnData) {
+        if ([returnData[@"data"][@"result_code"] integerValue] != 0) {
+            NSError *error = [[NSError alloc] initWithDomain:@"BXPButton"
+                                                        code:-999
+                                                    userInfo:@{@"errorInfo":@"Read Failed"}];
+            if (failedBlock) {
+                failedBlock(error);
+            }
+            return;
+        }
+        MKScannerBXPButtonReadModel *tempModel = [[MKScannerBXPButtonReadModel alloc] init];
+        if (returnData[@"data"][@"battery_level"]) {
+            tempModel.batteryLevel = [NSString stringWithFormat:@"%@",returnData[@"data"][@"battery_level"]];
+        }
+        tempModel.batteryVoltage = [NSString stringWithFormat:@"%@",returnData[@"data"][@"battery_v"]];
+        tempModel.singleAlarmNum = [NSString stringWithFormat:@"%@",returnData[@"data"][@"single_alarm_num"]];
+        tempModel.doubleAlarmNum = [NSString stringWithFormat:@"%@",returnData[@"data"][@"double_alarm_num"]];
+        tempModel.longAlarmNum = [NSString stringWithFormat:@"%@",returnData[@"data"][@"long_alarm_num"]];
+        tempModel.alarmStatus = [NSString stringWithFormat:@"%@",returnData[@"data"][@"alarm_status"]];
+        if (sucBlock) {
+            sucBlock(tempModel);
+        }
+    }
                                                             failedBlock:failedBlock];
 }
 
@@ -112,6 +132,44 @@
                                              failedBlock:failedBlock];
 }
 
+- (void)readBatteryAdvModeWithSucBlock:(void (^)(NSInteger mode))sucBlock
+                           failedBlock:(void (^)(NSError *error))failedBlock {
+    [MKGTMQTTInterface gt_bxpBtnReadBatteryAdvModeWithBleMac:[MKGTManageBleDevicesManager shared].bleMac
+                                                  macAddress:[MKScannerDeviceModelManager shared].macAddress
+                                                       topic:[MKScannerDeviceModelManager shared].subscribedTopic
+                                                    sucBlock:^(id  _Nonnull returnData) {
+        if ([returnData[@"data"][@"result_code"] integerValue] != 0) {
+            NSError *error = [[NSError alloc] initWithDomain:@"BXPButton"
+                                                        code:-999
+                                                    userInfo:@{@"errorInfo":@"Read Failed"}];
+            if (failedBlock) {
+                failedBlock(error);
+            }
+            return;
+        }
+        NSInteger battMode = [returnData[@"data"][@"batt_adv_mode"] integerValue];
+        if (sucBlock) {
+            sucBlock(battMode);
+        }
+    }
+                                                 failedBlock:failedBlock];
+}
+
+- (void)configBatteryAdvMode:(NSInteger)mode
+                    sucBlock:(void (^)(void))sucBlock
+                 failedBlock:(void (^)(NSError *error))failedBlock {
+    [MKGTMQTTInterface gt_bxpBtnConfigBatteryAdvMode:mode
+                                              bleMac:[MKGTManageBleDevicesManager shared].bleMac
+                                          macAddress:[MKScannerDeviceModelManager shared].macAddress
+                                               topic:[MKScannerDeviceModelManager shared].subscribedTopic
+                                            sucBlock:^(id  _Nonnull returnData) {
+        if (sucBlock) {
+            sucBlock();
+        }
+    }
+                                         failedBlock:failedBlock];
+}
+
 #pragma mark - notes
 - (void)receiveDisconnect:(NSNotification *)note {
     NSDictionary *user = note.userInfo;
@@ -125,6 +183,19 @@
     if (self.receiveDisconnectBlock) {
         self.receiveDisconnectBlock();
     }
+}
+
+#pragma mark - Private method
+- (void)setupParams {
+    _title = [MKScannerDeviceModelManager shared].deviceName;
+    _isV2 = [MKScannerDeviceModelManager shared].isV2;
+    _deviceBleInfo = [MKGTManageBleDevicesManager shared].deviceBleInfo;
+    
+    NSString *firmware = _deviceBleInfo[@"data"][@"firmware_version"];
+    firmware = [firmware stringByReplacingOccurrencesOfString:@"V" withString:@""];
+    firmware = [firmware stringByReplacingOccurrencesOfString:@"." withString:@""];
+    BOOL deviceV2 = ([firmware integerValue] >= 200);
+    _supportBatteryMode = ([MKScannerDeviceModelManager shared].isV2 && deviceV2);
 }
 
 - (void)addNotes {

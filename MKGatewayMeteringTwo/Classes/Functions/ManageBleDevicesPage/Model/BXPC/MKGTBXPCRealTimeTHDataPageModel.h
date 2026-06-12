@@ -19,11 +19,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, copy)void (^receiveHTDataBlock)(NSString *temperature, NSString *humidity);
 
-/// 监听实时的温湿度数据
-- (void)notifyRealTimeHTData:(BOOL)isOn
-                    sucBlock:(void (^)(void))sucBlock
-                 failedBlock:(void (^)(NSError *error))failedBlock;
-
 @end
 
 NS_ASSUME_NONNULL_END

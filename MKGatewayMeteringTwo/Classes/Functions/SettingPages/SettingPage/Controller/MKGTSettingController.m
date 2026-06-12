@@ -148,7 +148,6 @@ UITableViewDataSource>
     if (indexPath.section == 2 && indexPath.row == 2) {
         //Advertise iBeacon
         MKGTAdvBeaconModel *model = [[MKGTAdvBeaconModel alloc] init];
-        model.isV2 = [MKScannerDeviceModelManager shared].isV2;
         MKScannerBeaconController *vc = [[MKScannerBeaconController alloc] initWithProtocol:model];
         [self.navigationController pushViewController:vc animated:YES];
         return;
@@ -176,12 +175,7 @@ UITableViewDataSource>
     }
     if (indexPath.section == 4 && indexPath.row == 2) {
         //Device information
-        id <MKScannerDeviceInfoProtocol>protocol = nil;
-        if ([MKScannerDeviceModelManager shared].isV2) {
-            protocol = [[MKGTDeviceInfoV2Model alloc] init];
-        }else {
-            protocol = [[MKGTDeviceInfoModel alloc] init];
-        }
+        id <MKScannerDeviceInfoProtocol>protocol = [[MKGTDeviceInfoModel alloc] init];
         
         MKScannerDeviceInfoController *vc = [[MKScannerDeviceInfoController alloc] initWithProtocol:protocol];
         [self.navigationController pushViewController:vc animated:YES];

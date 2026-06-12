@@ -112,6 +112,22 @@
         }
         return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskBxpBtnConfigAdvParamsOperation];
     }
+    if (msgID == 3125) {
+        //BXP-B-D 广播电池类型
+        BOOL success = ([json[@"result_code"] integerValue] == 0);
+        if (!success) {
+            return @{};
+        }
+        return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskBxpBtnReadBatteryAdvModeOperation];
+    }
+    if (msgID == 3127) {
+        //BXP-B-D 广播电池类型
+        BOOL success = ([json[@"result_code"] integerValue] == 0);
+        if (!success) {
+            return @{};
+        }
+        return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskBxpBtnConfigBatteryAdvModeOperation];
+    }
     if (msgID == 3151) {
         //BXP-B-CR 连接设备
         BOOL success = ([json[@"result_code"] integerValue] == 0);
@@ -215,6 +231,22 @@
             return @{};
         }
         return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskBxpBtnCRConfigAdvParamsOperation];
+    }
+    if (msgID == 3179) {
+        //BXP-B-CR读取广播中电池电压显示类型
+        BOOL success = ([json[@"result_code"] integerValue] == 0);
+        if (!success) {
+            return @{};
+        }
+        return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskBxpBtnCRReadBatteryAdvModeOperation];
+    }
+    if (msgID == 3181) {
+        //BXP-B-CR配置广播中电池电压显示类型
+        BOOL success = ([json[@"result_code"] integerValue] == 0);
+        if (!success) {
+            return @{};
+        }
+        return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskBxpBtnCRConfigBatteryAdvModeOperation];
     }
     if (msgID == 3301) {
         //网关连接指定mac地址的蓝牙设备
@@ -649,6 +681,22 @@
         }
         return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskConfigBXPSAdvParamsOperation];
     }
+    if (msgID == 3536) {
+        //BXP-S 读取电池电压显示类型
+        BOOL success = ([json[@"result_code"] integerValue] == 0);
+        if (!success) {
+            return @{};
+        }
+        return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskReadBXPSBatteryAdvModeOperation];
+    }
+    if (msgID == 3538) {
+        //BXP-S 配置电池电压显示类型
+        BOOL success = ([json[@"result_code"] integerValue] == 0);
+        if (!success) {
+            return @{};
+        }
+        return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskConfigBXPSBatteryAdvModeOperation];
+    }
     if (msgID == 3551) {
         //MK Pir 连接设备
         BOOL success = ([json[@"result_code"] integerValue] == 0);
@@ -970,6 +1018,12 @@
     }else if (msgID == 1064) {
         //配置过滤NanoBeacon信息
         operationID = mk_gt_server_taskConfigFilterByNanoBeaconOperation;
+    }else if (msgID == 1065) {
+        //配置各beacon解析开关
+        operationID = mk_gt_server_taskConfigDataParsingSettingOperation;
+    }else if (msgID == 1066) {
+        //配置蓝牙扫描模式
+        operationID = mk_gt_server_taskConfigBleScanModeOperation;
     }else if (msgID == 1080) {
         //配置计量数据上报开关
         operationID = mk_gt_server_taskConfigMeteringSwitchOperation;
@@ -1120,6 +1174,12 @@
     }else if (msgID == 2064) {
         //读取NanoBeacon过滤内容
         operationID = mk_gt_server_taskReadFilterByNanoBeaconOperation;
+    }else if (msgID == 2065) {
+        //读取各beacon解析开关
+        operationID = mk_gt_server_taskReadDataParsingSettingOperation;
+    }else if (msgID == 2066) {
+        //读取蓝牙扫描模式
+        operationID = mk_gt_server_taskReadBleScanModeOperation;
     }else if (msgID == 2080) {
         //读取计量数据上报开关
         operationID = mk_gt_server_taskReadMeteringSwitchOperation;

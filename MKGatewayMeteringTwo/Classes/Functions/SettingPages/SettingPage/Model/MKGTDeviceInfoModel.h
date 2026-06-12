@@ -20,31 +20,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, copy)NSString *manu;
 
-@property (nonatomic, copy)NSString *firmware;
-
-@property (nonatomic, copy)NSString *software;
-
-@property (nonatomic, copy)NSString *hardware;
-
-@property (nonatomic, copy)NSString *wifiStaMac;
-
-@property (nonatomic, copy)NSString *btMac;
-
-- (void)readDataWithSucBlock:(void (^)(NSArray <MKScannerDeviceInfoModel *>*dataList))sucBlock
-                 failedBlock:(void (^)(NSError *error))failedBlock;
-
-@end
-
-
-
-@interface MKGTDeviceInfoV2Model : NSObject<MKScannerDeviceInfoProtocol>
-
-@property (nonatomic, copy)NSString *deviceName;
-
-@property (nonatomic, copy)NSString *productMode;
-
-@property (nonatomic, copy)NSString *manu;
-
 @property (nonatomic, copy)NSString *hardware;
 
 @property (nonatomic, copy)NSString *software;
@@ -56,9 +31,6 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, copy)NSString *bleFirmware;
 
 @property (nonatomic, copy)NSString *btMac;
-
-- (void)readDataWithSucBlock:(void (^)(NSArray <MKScannerDeviceInfoModel *>*dataList))sucBlock
-                 failedBlock:(void (^)(NSError *error))failedBlock;
 
 @end
 

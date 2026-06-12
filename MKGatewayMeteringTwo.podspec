@@ -37,15 +37,15 @@ TODO: Add long description of the pod here.
   # ========== DeviceModel 层 ==========
   s.subspec 'DeviceModel' do |ss|
     ss.source_files = 'MKGatewayMeteringTwo/Classes/DeviceModel/**/*.{h,m}'
-    ss.dependency 'MKBaseModuleLibrary'
     ss.dependency 'MKGatewayMeteringTwo/SDK'
   end
   
   # ========== 数据库层 ==========
   s.subspec 'DatabaseManager' do |ss|
     ss.source_files = 'MKGatewayMeteringTwo/Classes/DatabaseManager/**/*.{h,m}'
-    ss.dependency 'MKGatewayMeteringTwo/SDK'
+    
     ss.dependency 'FMDB'
+    
     ss.dependency 'MKGatewayMeteringTwo/DeviceModel'
   end
   

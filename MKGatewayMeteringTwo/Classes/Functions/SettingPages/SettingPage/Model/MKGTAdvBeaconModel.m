@@ -46,8 +46,6 @@
  */
 @property (nonatomic, assign)NSInteger txPower;
 
-@property (nonatomic, assign)NSInteger rssi1m;
-
 @property (nonatomic, assign)BOOL connectable;
 
 @end
@@ -56,6 +54,14 @@
 @end
 
 @implementation MKGTAdvBeaconModel
+
+- (instancetype)init {
+    if (self = [super init]) {
+        _supportRssi1m = NO;
+        _supportConnectable = [MKScannerDeviceModelManager shared].isV2;
+    }
+    return self;
+}
 
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     [MKGTMQTTInterface gt_readAdvertiseBeaconParamsWithMacAddress:[MKScannerDeviceModelManager shared].macAddress
@@ -67,8 +73,10 @@
         self.uuid = SafeStr(returnData[@"data"][@"uuid"]);
         self.advInterval = [NSString stringWithFormat:@"%@",returnData[@"data"][@"adv_interval"]];
         self.txPower = [returnData[@"data"][@"tx_power"] integerValue];
-        self.rssi1m = [returnData[@"data"][@"rssi_1m"] integerValue];
-        if (self.isV2) {
+        if (self.supportRssi1m) {
+            self.rssi1m = [returnData[@"data"][@"rssi_1m"] integerValue];
+        }
+        if (self.supportConnectable) {
             self.connectable = ([returnData[@"data"][@"connectable"] integerValue] == 1);
         }
         if (sucBlock) {
@@ -86,9 +94,8 @@
     dataModel.uuid = self.uuid;
     dataModel.advInterval = [self.advInterval integerValue];
     dataModel.txPower = self.txPower;
-    dataModel.rssi1m = self.rssi1m;
     
-    if (self.isV2) {
+    if (self.supportConnectable) {
         dataModel.connectable = self.connectable;
         [MKGTMQTTInterface gt_configV2AdvertiseBeaconParams:dataModel
                                                  macAddress:[MKScannerDeviceModelManager shared].macAddress

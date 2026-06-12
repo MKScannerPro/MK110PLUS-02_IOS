@@ -25,9 +25,9 @@
 #import "MKScannerFilterByMacController.h"
 #import "MKScannerFilterByAdvNameController.h"
 #import "MKScannerDataUploadIntervalController.h"
-#import "MKScannerDuplicateDataFilterController.h"
 #import "MKScannerUploadDataOptionV2Controller.h"
 #import "MKScannerFilterByRawDataController.h"
+#import "MKScannerDataParsingController.h"
 #import "MKScannerFilterCell.h"
 
 #import "MKGTDeviceModel.h"
@@ -37,9 +37,9 @@
 #import "MKGTFilterByAdvNameModel.h"
 #import "MKGTFilterByMacModel.h"
 #import "MKGTDataUploadIntervalModel.h"
-#import "MKGTDuplicateDataFilterModel.h"
 #import "MKGTUploadDataOptionModel.h"
 #import "MKGTFilterByRawDataModel.h"
+#import "MKGTDataParsingPageModel.h"
 
 @interface MKGTUploadOptionV2Controller ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -57,8 +57,6 @@ MKScannerFilterCellDelegate>
 @property (nonatomic, strong)NSMutableArray *section3List;
 
 @property (nonatomic, strong)NSMutableArray *section4List;
-
-@property (nonatomic, strong)NSMutableArray *section5List;
 
 @property (nonatomic, strong)NSMutableArray *headerList;
 
@@ -92,7 +90,7 @@ MKScannerFilterCellDelegate>
 
 #pragma mark - UITableViewDelegate
 - (CGFloat)tableView:(UITableView *)tableView heightForHeaderInSection:(NSInteger)section {
-    if (section == 4 || section == 5) {
+    if (section == 3 || section == 4) {
         return 10;
     }
     return 0.f;
@@ -126,13 +124,6 @@ MKScannerFilterCellDelegate>
         }
         return;
     }
-    if (indexPath.section == 5) {
-        MKNormalTextCellModel *cellModel = self.section5List[indexPath.row];
-        if (ValidStr(cellModel.methodName) && [self respondsToSelector:NSSelectorFromString(cellModel.methodName)]) {
-            [self performSelector:NSSelectorFromString(cellModel.methodName) withObject:nil];
-        }
-        return;
-    }
 }
 
 #pragma mark - UITableViewDataSource
@@ -154,12 +145,9 @@ MKScannerFilterCellDelegate>
         return self.section3List.count;
     }
     if (section == 4) {
-        return 0;
-//        return self.section4List.count;
+        return self.section4List.count;
     }
-    if (section == 5) {
-        return self.section5List.count;
-    }
+    
     return 0;
 }
 
@@ -187,13 +175,8 @@ MKScannerFilterCellDelegate>
         cell.delegate = self;
         return cell;
     }
-    if (indexPath.section == 4) {
-        MKNormalTextCell *cell = [MKNormalTextCell initCellWithTableView:tableView];
-        cell.dataModel = self.section4List[indexPath.row];
-        return cell;
-    }
     MKNormalTextCell *cell = [MKNormalTextCell initCellWithTableView:tableView];
-    cell.dataModel = self.section5List[indexPath.row];
+    cell.dataModel = self.section4List[indexPath.row];
     return cell;
 }
 
@@ -219,7 +202,7 @@ MKScannerFilterCellDelegate>
         return;
     }
     if (index == 1) {
-        //Filter Relationship
+        //Filter Logic
         self.dataModel.relationship = dataListIndex;
         MKScannerFilterCellModel *cellModel = self.section3List[0];
         cellModel.dataListIndex = dataListIndex;
@@ -229,6 +212,13 @@ MKScannerFilterCellDelegate>
         //Duplicate Data Filter
         self.dataModel.rule = dataListIndex;
         MKScannerFilterCellModel *cellModel = self.section3List[1];
+        cellModel.dataListIndex = dataListIndex;
+        return;
+    }
+    if (index == 3) {
+        //Scan Mode
+        self.dataModel.scanMode = dataListIndex;
+        MKScannerFilterCellModel *cellModel = self.section3List[2];
         cellModel.dataListIndex = dataListIndex;
         return;
     }
@@ -255,12 +245,6 @@ MKScannerFilterCellDelegate>
     [self.navigationController pushViewController:vc animated:YES];
 }
 
-- (void)duplicateDataFilter {
-    MKGTDuplicateDataFilterModel *model = [[MKGTDuplicateDataFilterModel alloc] init];
-    MKScannerDuplicateDataFilterController *vc = [[MKScannerDuplicateDataFilterController alloc] init];
-    [self.navigationController pushViewController:vc animated:YES];
-}
-
 - (void)uploadDataOption {
     MKGTUploadDataOptionModel *model = [[MKGTUploadDataOptionModel alloc] init];
     model.isV2 = YES;
@@ -271,6 +255,12 @@ MKScannerFilterCellDelegate>
 - (void)uploadDataInterval {
     MKGTDataUploadIntervalModel *model = [[MKGTDataUploadIntervalModel alloc] init];
     MKScannerDataUploadIntervalController *vc = [[MKScannerDataUploadIntervalController alloc] initWithProtocol:model];
+    [self.navigationController pushViewController:vc animated:YES];
+}
+
+- (void)dataParsingSetting {
+    MKGTDataParsingPageModel *model = [[MKGTDataParsingPageModel alloc] init];
+    MKScannerDataParsingController *vc = [[MKScannerDataParsingController alloc] initWithProtocol:model];
     [self.navigationController pushViewController:vc animated:YES];
 }
 
@@ -310,9 +300,8 @@ MKScannerFilterCellDelegate>
     [self loadSection2Datas];
     [self loadSection3Datas];
     [self loadSection4Datas];
-    [self loadSection5Datas];
     
-    for (NSInteger i = 0; i < 6; i ++) {
+    for (NSInteger i = 0; i < 5; i ++) {
         MKTableSectionLineHeaderModel *headerModel = [[MKTableSectionLineHeaderModel alloc] init];
         [self.headerList addObject:headerModel];
     }
@@ -336,7 +325,7 @@ MKScannerFilterCellDelegate>
     MKScannerFilterCellModel *cellModel = [[MKScannerFilterCellModel alloc] init];
     cellModel.index = 0;
     cellModel.msg = @"Filter by PHY";
-    cellModel.dataList = @[@"1M PHY(V4.2)",@"1M PHY(V5.0)",@"1M PHY(V4.2) & 1M PHY(V5.0)",@"Coded PHY(V5.0)"];
+    cellModel.dataList = @[@"1M PHY(V4.2)",@"1M PHY(V5.0)",@"1M PHY(V4.2) & 1M PHY(V5.0)",@"Coded PHY(V5.0)",@"1M PHY&Coded PHY (V5.0)"];
     cellModel.dataListIndex = self.dataModel.phy;
     [self.section1List addObject:cellModel];
 }
@@ -365,7 +354,7 @@ MKScannerFilterCellDelegate>
     MKScannerFilterCellModel *cellModel1 = [[MKScannerFilterCellModel alloc] init];
     cellModel1.index = 1;
     cellModel1.msg = @"Filter Relationship";
-    cellModel1.dataList = @[@"Null",@"Only MAC",@"Only ADV Name",@"Only RAW DATA",@"ADV name&Raw data",@"MAC&ADV name&Raw data",@"ADV name | Raw data",@"ADV Name & MAC"];
+    cellModel1.dataList = @[@"Null",@"Only MAC",@"Only ADV Name",@"Only RAW DATA",@"ADV name&Raw data",@"MAC&ADV name&Raw data",@"ADV name | Raw data",@"ADV Name & MAC",@"MAC/ADV name/Raw data"];
     cellModel1.dataListIndex = self.dataModel.relationship;
     [self.section3List addObject:cellModel1];
     
@@ -375,28 +364,33 @@ MKScannerFilterCellDelegate>
     cellModel2.dataList = @[@"None",@"MAC",@"MAC+Data type",@"MAC+Raw data"];
     cellModel2.dataListIndex = self.dataModel.rule;
     [self.section3List addObject:cellModel2];
+    
+    MKScannerFilterCellModel *cellModel3 = [[MKScannerFilterCellModel alloc] init];
+    cellModel3.index = 3;
+    cellModel3.msg = @"Scan Mode";
+    cellModel3.dataList = @[@"Active scan",@"Passive scan"];
+    cellModel3.dataListIndex = self.dataModel.scanMode;
+    [self.section3List addObject:cellModel3];
 }
 
 - (void)loadSection4Datas {
-    MKNormalTextCellModel *cellModel = [[MKNormalTextCellModel alloc] init];
-    cellModel.showRightIcon = YES;
-    cellModel.leftMsg = @"Duplicate Data Filter";
-    cellModel.methodName = @"duplicateDataFilter";
-    [self.section4List addObject:cellModel];
-}
-
-- (void)loadSection5Datas {
     MKNormalTextCellModel *cellModel1 = [[MKNormalTextCellModel alloc] init];
     cellModel1.showRightIcon = YES;
     cellModel1.leftMsg = @"Upload Data Option";
     cellModel1.methodName = @"uploadDataOption";
-    [self.section5List addObject:cellModel1];
+    [self.section4List addObject:cellModel1];
     
     MKNormalTextCellModel *cellModel2 = [[MKNormalTextCellModel alloc] init];
     cellModel2.showRightIcon = YES;
     cellModel2.leftMsg = @"Data Upload Interval";
     cellModel2.methodName = @"uploadDataInterval";
-    [self.section5List addObject:cellModel2];
+    [self.section4List addObject:cellModel2];
+    
+    MKNormalTextCellModel *cellModel3 = [[MKNormalTextCellModel alloc] init];
+    cellModel3.showRightIcon = YES;
+    cellModel3.leftMsg = @"Data parsing setting";
+    cellModel3.methodName = @"dataParsingSetting";
+    [self.section4List addObject:cellModel3];
 }
 
 #pragma mark - UI
@@ -458,13 +452,6 @@ MKScannerFilterCellDelegate>
         _section4List = [NSMutableArray array];
     }
     return _section4List;
-}
-
-- (NSMutableArray *)section5List {
-    if (!_section5List) {
-        _section5List = [NSMutableArray array];
-    }
-    return _section5List;
 }
 
 - (NSMutableArray *)headerList {
