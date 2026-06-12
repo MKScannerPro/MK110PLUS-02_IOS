@@ -14,9 +14,15 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface MKGTIndicatorSetingsModel : NSObject<gt_indicatorLightStatusProtocol>
 
+@property (nonatomic, assign)BOOL supportBle;
+
 @property (nonatomic, assign)BOOL server_connecting;
 
 @property (nonatomic, assign)BOOL server_connected;
+
+@property (nonatomic, assign)BOOL ble_adv_led;
+
+@property (nonatomic, assign)BOOL ble_connected_led;
 
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
 

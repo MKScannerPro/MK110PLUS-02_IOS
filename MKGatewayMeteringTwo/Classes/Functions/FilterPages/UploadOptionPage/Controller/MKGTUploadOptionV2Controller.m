@@ -353,7 +353,7 @@ MKScannerFilterCellDelegate>
 - (void)loadSection3Datas {
     MKScannerFilterCellModel *cellModel1 = [[MKScannerFilterCellModel alloc] init];
     cellModel1.index = 1;
-    cellModel1.msg = @"Filter Relationship";
+    cellModel1.msg = @"Filter Logic";
     cellModel1.dataList = @[@"Null",@"Only MAC",@"Only ADV Name",@"Only RAW DATA",@"ADV name&Raw data",@"MAC&ADV name&Raw data",@"ADV name | Raw data",@"ADV Name & MAC",@"MAC/ADV name/Raw data"];
     cellModel1.dataListIndex = self.dataModel.relationship;
     [self.section3List addObject:cellModel1];
@@ -376,7 +376,7 @@ MKScannerFilterCellDelegate>
 - (void)loadSection4Datas {
     MKNormalTextCellModel *cellModel1 = [[MKNormalTextCellModel alloc] init];
     cellModel1.showRightIcon = YES;
-    cellModel1.leftMsg = @"Upload Data Option";
+    cellModel1.leftMsg = @"Data Upload Option";
     cellModel1.methodName = @"uploadDataOption";
     [self.section4List addObject:cellModel1];
     

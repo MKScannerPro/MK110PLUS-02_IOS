@@ -19,11 +19,22 @@
 
 @implementation MKGTBXPTRemoteReminderPageModel
 
-- (void)configDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
+- (instancetype)init {
+    if (self = [super init]) {
+        _supportBuzzer = NO;
+    }
+    return self;
+}
+
+- (void)ledRemoteReminderWithColor:(NSInteger)color
+                      blinkingTime:(NSInteger)blinkingTime
+                  blinkingInterval:(NSInteger)blinkingInterval
+                          sucBlock:(void (^)(void))sucBlock
+                       failedBlock:(void (^)(NSError *error))failedBlock {
     [MKGTMQTTInterface gt_bxpBXPTLedRemoteReminderWithBleMac:[MKGTManageBleDevicesManager shared].bleMac
-                                                       color:self.color
-                                                blinkingTime:[self.blinkingTime integerValue]
-                                            blinkingInterval:[self.blinkingInterval integerValue]
+                                                       color:color
+                                                blinkingTime:blinkingTime
+                                            blinkingInterval:blinkingInterval
                                                   macAddress:[MKScannerDeviceModelManager shared].macAddress
                                                        topic:[MKScannerDeviceModelManager shared].subscribedTopic
                                                     sucBlock:^(id  _Nonnull returnData) {

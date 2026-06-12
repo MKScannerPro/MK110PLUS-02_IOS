@@ -102,9 +102,15 @@ typedef NS_ENUM(NSInteger, mk_gt_bleScanMode) {
 
 @protocol gt_indicatorLightStatusProtocol <NSObject>
 
+@property (nonatomic, assign)BOOL supportBle;
+
 @property (nonatomic, assign)BOOL server_connecting;
 
 @property (nonatomic, assign)BOOL server_connected;
+
+@property (nonatomic, assign)BOOL ble_adv_led;
+
+@property (nonatomic, assign)BOOL ble_connected_led;
 
 @end
 

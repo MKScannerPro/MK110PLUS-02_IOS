@@ -16,12 +16,23 @@
 
 @implementation MKGTIndicatorSetingsModel
 
+- (instancetype)init {
+    if (self = [super init]) {
+        _supportBle = ![MKScannerDeviceModelManager shared].isV2;
+    }
+    return self;
+}
+
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     [MKGTMQTTInterface gt_readIndicatorLightStatusWithMacAddress:[MKScannerDeviceModelManager shared].macAddress
                                                            topic:[MKScannerDeviceModelManager shared].subscribedTopic
                                                         sucBlock:^(id  _Nonnull returnData) {
         self.server_connecting = [returnData[@"data"][@"server_connecting_led"] boolValue];
         self.server_connected = [returnData[@"data"][@"server_connected_led"] boolValue];
+        if (self.supportBle) {
+            self.ble_adv_led = [returnData[@"data"][@"ble_adv_led"] boolValue];
+            self.ble_connected_led = [returnData[@"data"][@"ble_connected_led"] boolValue];
+        }
         if (sucBlock) {
             sucBlock();
         }

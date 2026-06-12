@@ -681,6 +681,14 @@
         }
         return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskConfigBXPSAdvParamsOperation];
     }
+    if (msgID == 3534) {
+        //BXP-S 蜂鸣器
+        BOOL success = ([json[@"result_code"] integerValue] == 0);
+        if (!success) {
+            return @{};
+        }
+        return [self dataParserGetDataSuccess:json operationID:mk_gt_server_taskBXPSBuzzerRemoteReminderOperation];
+    }
     if (msgID == 3536) {
         //BXP-S 读取电池电压显示类型
         BOOL success = ([json[@"result_code"] integerValue] == 0);

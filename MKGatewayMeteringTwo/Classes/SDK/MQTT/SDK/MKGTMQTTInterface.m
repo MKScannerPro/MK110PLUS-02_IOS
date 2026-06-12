@@ -274,15 +274,19 @@
         [self operationFailedBlockWithMsg:@"Params error" failedBlock:failedBlock];
         return;
     }
+    NSMutableDictionary *dic = [NSMutableDictionary dictionary];
+    dic[@"server_connecting_led"] = (protocol.server_connecting ? @(1) : @(0));
+    dic[@"server_connected_led"] = (protocol.server_connected ? @(1) : @(0));
+    if (protocol.supportBle) {
+        dic[@"ble_adv_led"] = (protocol.ble_adv_led ? @(1) : @(0));
+        dic[@"ble_connected_led"] = (protocol.ble_connected_led ? @(1) : @(0));
+    }
     NSDictionary *data = @{
         @"msg_id":@(1011),
         @"device_info":@{
                 @"mac":macAddress
         },
-        @"data":@{
-            @"server_connecting_led":(protocol.server_connecting ? @(1) : @(0)),
-            @"server_connected_led":(protocol.server_connected ? @(1) : @(0))
-        },
+        @"data":dic,
     };
     [[MKGTMQTTDataManager shared] sendData:data
                                      topic:topic
@@ -5853,6 +5857,46 @@
                                      topic:topic
                                 macAddress:macAddress
                                     taskID:mk_gt_server_taskConfigBXPSAdvParamsOperation
+                                  sucBlock:sucBlock
+                               failedBlock:failedBlock];
+}
+
++ (void)gt_bxpSBuzzerRemoteReminderWithBleMac:(NSString *)bleMacAddress
+                                     ringTime:(NSInteger)ringTime
+                                 ringInterval:(NSInteger)ringInterval
+                                   macAddress:(NSString *)macAddress
+                                        topic:(NSString *)topic
+                                     sucBlock:(void (^)(id returnData))sucBlock
+                                  failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *checkMsg = [self checkMacAddress:macAddress topic:topic];
+    if (ValidStr(checkMsg)) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    if (!ValidStr(bleMacAddress) || bleMacAddress.length != 12 || ![bleMacAddress regularExpressions:isHexadecimal]) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    if (ringTime < 1 || ringTime > 600 || ringInterval < 1 || ringInterval > 100) {
+        [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
+        return;
+    }
+    NSDictionary *data = @{
+        @"msg_id":@(1533),
+        @"device_info":@{
+                @"mac":macAddress
+        },
+        @"data":@{
+            @"mac":bleMacAddress,
+            @"ring_time":@(ringTime * 10),
+            @"ring_interval":@(ringInterval * 100)
+        }
+    };
+    
+    [[MKGTMQTTDataManager shared] sendData:data
+                                     topic:topic
+                                macAddress:macAddress
+                                    taskID:mk_gt_server_taskBXPSBuzzerRemoteReminderOperation
                                   sucBlock:sucBlock
                                failedBlock:failedBlock];
 }

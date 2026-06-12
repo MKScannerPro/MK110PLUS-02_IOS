@@ -208,6 +208,7 @@ typedef NS_ENUM(NSInteger, mk_gt_serverOperationID) {
     mk_gt_server_taskBXPSPowerOffOperation,                 //BXP-S 远程关机
     mk_gt_server_taskReadBXPSAdvParamsOperation,            //BXP-S 读取通道广播参数
     mk_gt_server_taskConfigBXPSAdvParamsOperation,          //BXP-S 配置通道广播参数
+    mk_gt_server_taskBXPSBuzzerRemoteReminderOperation, //BXP-S 蜂鸣器
     mk_gt_server_taskReadBXPSBatteryAdvModeOperation,       //BXP-S 读取电池电压显示类型
     mk_gt_server_taskConfigBXPSBatteryAdvModeOperation,     //BXP-S 配置电池电压显示类型
     

@@ -14,11 +14,8 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface MKGTBXPTRemoteReminderPageModel : NSObject<MKScannerBXPSReminderProtocol>
 
-@property (nonatomic, assign)NSInteger color;
-
-@property (nonatomic, copy)NSString *blinkingTime;
-
-@property (nonatomic, copy)NSString *blinkingInterval;
+/// 是否支持蜂鸣器功能
+@property (nonatomic, assign)BOOL supportBuzzer;
 
 @end
 
