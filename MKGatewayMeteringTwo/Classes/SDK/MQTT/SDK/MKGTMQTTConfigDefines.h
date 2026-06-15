@@ -356,6 +356,8 @@ typedef NS_ENUM(NSInteger, mk_gt_bleScanMode) {
 
 @property (nonatomic, assign)BOOL connectable;
 
+@property (nonatomic, assign)NSInteger rssi1m;
+
 @end
 
 

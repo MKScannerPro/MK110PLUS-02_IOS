@@ -3193,7 +3193,8 @@
             @"uuid":SafeStr(protocol.uuid),
             @"adv_interval":@(protocol.advInterval),
             @"tx_power":@(protocol.txPower),
-            @"connectable":(protocol.connectable ? @(1) : @(0))
+            @"connectable":(protocol.connectable ? @(1) : @(0)),
+            @"rssi_1m":@(protocol.rssi1m)
         },
     };
     [[MKGTMQTTDataManager shared] sendData:data

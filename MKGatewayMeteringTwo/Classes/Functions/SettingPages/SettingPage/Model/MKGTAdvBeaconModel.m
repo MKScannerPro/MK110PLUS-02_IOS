@@ -48,6 +48,8 @@
 
 @property (nonatomic, assign)BOOL connectable;
 
+@property (nonatomic, assign)NSInteger rssi1m;
+
 @end
 
 @implementation MKGTAdvBeaconParamsModel
@@ -57,7 +59,7 @@
 
 - (instancetype)init {
     if (self = [super init]) {
-        _supportRssi1m = NO;
+        _supportRssi1m = [MKScannerDeviceModelManager shared].isV2;
         _supportConnectable = [MKScannerDeviceModelManager shared].isV2;
     }
     return self;
@@ -94,6 +96,9 @@
     dataModel.uuid = self.uuid;
     dataModel.advInterval = [self.advInterval integerValue];
     dataModel.txPower = self.txPower;
+    if (self.supportRssi1m) {
+        dataModel.rssi1m = self.rssi1m;
+    }
     
     if (self.supportConnectable) {
         dataModel.connectable = self.connectable;
