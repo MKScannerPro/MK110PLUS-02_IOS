@@ -61,6 +61,9 @@ NS_ASSUME_NONNULL_BEGIN
 
 - (NSString *)checkParams;
 
+/// 整数更新完成回调，1:成功 其他:失败
+@property (nonatomic, copy)void (^receiveUpdateCertsBlock)(NSInteger result);
+
 /// 更新数据
 /// @param model 数据源
 - (void)updateValue:(NSDictionary *)json;

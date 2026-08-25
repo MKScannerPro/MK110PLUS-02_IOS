@@ -521,28 +521,28 @@ PODS:
     - MKGatewayMeteringTwo/Functions
     - MKScannerCommonModule
     - MLInputDodger
-  - MKIotCloudManager (0.0.12):
-    - MKIotCloudManager/SDK (= 0.0.12)
-    - MKIotCloudManager/View (= 0.0.12)
-  - MKIotCloudManager/SDK (0.0.12):
-    - MKIotCloudManager/SDK/Config (= 0.0.12)
-    - MKIotCloudManager/SDK/MKNetwork (= 0.0.12)
-    - MKIotCloudManager/SDK/NetworkService (= 0.0.12)
-  - MKIotCloudManager/SDK/Config (0.0.12)
-  - MKIotCloudManager/SDK/MKNetwork (0.0.12):
+  - MKIotCloudManager (0.0.13):
+    - MKIotCloudManager/SDK (= 0.0.13)
+    - MKIotCloudManager/View (= 0.0.13)
+  - MKIotCloudManager/SDK (0.0.13):
+    - MKIotCloudManager/SDK/Config (= 0.0.13)
+    - MKIotCloudManager/SDK/MKNetwork (= 0.0.13)
+    - MKIotCloudManager/SDK/NetworkService (= 0.0.13)
+  - MKIotCloudManager/SDK/Config (0.0.13)
+  - MKIotCloudManager/SDK/MKNetwork (0.0.13):
     - MKBaseModuleLibrary
     - MKIotCloudManager/SDK/Config
-  - MKIotCloudManager/SDK/NetworkService (0.0.12):
+  - MKIotCloudManager/SDK/NetworkService (0.0.13):
     - MKBaseModuleLibrary
     - MKIotCloudManager/SDK/Config
     - MKIotCloudManager/SDK/MKNetwork
-  - MKIotCloudManager/View (0.0.12):
-    - MKIotCloudManager/View/AccountLoginAlertView (= 0.0.12)
-    - MKIotCloudManager/View/ExitAccountAlertView (= 0.0.12)
-  - MKIotCloudManager/View/AccountLoginAlertView (0.0.12):
+  - MKIotCloudManager/View (0.0.13):
+    - MKIotCloudManager/View/AccountLoginAlertView (= 0.0.13)
+    - MKIotCloudManager/View/ExitAccountAlertView (= 0.0.13)
+  - MKIotCloudManager/View/AccountLoginAlertView (0.0.13):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKIotCloudManager/View/ExitAccountAlertView (0.0.12):
+  - MKIotCloudManager/View/ExitAccountAlertView (0.0.13):
     - MKBaseModuleLibrary
     - MKCustomUIModule
   - MKScannerCommonModule (0.1.13):
@@ -2559,13 +2559,13 @@ SPEC CHECKSUMS:
   MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
   MKBaseMQTTModule: 6a934ccf507e0eb807ef8f8a74dacd5d60216834
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
-  MKGatewayMeteringTwo: b68d69d695a3050699779f96bb2f6f8aeb2fd8b6
-  MKIotCloudManager: 241bd4bb7fae48e6b031c69a40c26637aabe67be
+  MKGatewayMeteringTwo: 5f6e67a272aa62201df5e89e8d6e693e75eb16a3
+  MKIotCloudManager: 42c48390291e8293df22a8b16f6781fb634ac2ac
   MKScannerCommonModule: 97748cb35e4474a0af7d21854c924e6b69fdc2d9
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
 
-PODFILE CHECKSUM: 0c7c978d0b82986360be0878bb04ad01dfb798cc
+PODFILE CHECKSUM: e30bf7fcf44e2891870380cecaefb18dbfee2489
 
 COCOAPODS: 1.16.2
