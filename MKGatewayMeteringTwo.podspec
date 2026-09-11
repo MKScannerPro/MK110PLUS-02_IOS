@@ -21,6 +21,7 @@ TODO: Add long description of the pod here.
   s.dependency 'MKBaseModuleLibrary'
   s.dependency 'MKCustomUIModule'
   s.dependency 'MKScannerCommonModule'
+  s.dependency 'MKIotDMApp/LoginManager'
   
   # ========== Target 层 ==========
   s.subspec 'Target' do |ss|
@@ -56,12 +57,6 @@ TODO: Add long description of the pod here.
     ss.dependency 'MKBaseMQTTModule'
   end
   
-  # ========== 登录管理 ==========
-  s.subspec 'LoginManager' do |ss|
-    ss.source_files = 'MKGatewayMeteringTwo/Classes/LoginManager/**/*.{h,m}'
-    ss.dependency 'MKIotCloudManager'
-  end
-  
   # ========== 扫描模块管理 ==========
   s.subspec 'ScannerModuleManager' do |ss|
     ss.source_files = 'MKGatewayMeteringTwo/Classes/ScannerModuleManager/**/*.{h,m}'
@@ -77,7 +72,6 @@ TODO: Add long description of the pod here.
     ss.dependency 'MKGatewayMeteringTwo/DatabaseManager'
     ss.dependency 'MKGatewayMeteringTwo/DeviceModel'
     ss.dependency 'MKGatewayMeteringTwo/CTMediator'
-    ss.dependency 'MKGatewayMeteringTwo/LoginManager'
     ss.dependency 'MKGatewayMeteringTwo/ScannerModuleManager'
   end
   

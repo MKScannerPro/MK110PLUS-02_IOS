@@ -19,8 +19,7 @@
 #import "MKCustomUIAdopter.h"
 #import "MKAlertView.h"
 
-#import "MKIoTCloudAccountLoginAlertView.h"
-#import "MKIoTLoginService.h"
+#import <MKIotDMApp/MKIDMLoginManager.h>
 
 #import "MKNetworkManager.h"
 
@@ -37,8 +36,6 @@
 #import "MKGTDeviceDatabaseManager.h"
 
 #import "CTMediator+MKGTAdd.h"
-
-#import "MKGTUserLoginManager.h"
 
 #import "MKGTScannerModuleManager.h"
 
@@ -464,18 +461,24 @@ MKScannerDeviceModelDelegate>
         [self.view showCentralToast:@"Add devices first"];
         return;
     }
-    if (ValidStr([MKGTUserLoginManager shared].password)) {
-        //已经登陆过
-        [self login:[MKGTUserLoginManager shared].isHome username:[MKGTUserLoginManager shared].username password:[MKGTUserLoginManager shared].password];
+
+    @weakify(self);
+    if ([MKIDMLoginManager sharedManager].isLoggedIn) {
+        // 已登录，直接进入同步页
+        MKGTSyncDeviceController *vc = [[MKGTSyncDeviceController alloc] init];
+        vc.deviceList = self.dataList;
+        [self.navigationController pushViewController:vc animated:YES];
         return;
     }
-    MKIoTCloudAccountLoginAlertViewModel *viewModel = [[MKIoTCloudAccountLoginAlertViewModel alloc] init];
-    viewModel.account = [MKGTUserLoginManager shared].username;
-    viewModel.isHome = [MKGTUserLoginManager shared].isHome;
-    viewModel.password = [MKGTUserLoginManager shared].password;
-    MKIoTCloudAccountLoginAlertView *alertView = [[MKIoTCloudAccountLoginAlertView alloc] init];
-    [alertView showViewWithModel:viewModel completeBlock:^(NSString * _Nonnull account, NSString * _Nonnull password, BOOL isHome) {
-        [self login:isHome username:account password:password];
+
+    // 未登录，弹登录框，登录成功后再进入同步页
+    [[MKIDMLoginManager sharedManager] showLoginFromViewController:self
+                                                  navigateToTabBar:NO
+                                                        completion:^{
+        @strongify(self);
+        MKGTSyncDeviceController *vc = [[MKGTSyncDeviceController alloc] init];
+        vc.deviceList = self.dataList;
+        [self.navigationController pushViewController:vc animated:YES];
     }];
 }
 
@@ -627,21 +630,6 @@ MKScannerDeviceModelDelegate>
                                              selector:@selector(deviceConnectTimeout)
                                                  name:@"MKGTMQTTServerConnectFailedNotification"
                                                object:nil];
-}
-
-- (void)login:(BOOL)isHome username:(NSString *)username password:(NSString *)password {
-    [[MKHudManager share] showHUDWithTitle:@"Login..." inView:self.view isPenetration:NO];
-    [[MKIoTLoginService share] loginWithUsername:username password:password isHome:isHome sucBlock:^(id returnData) {
-        [[MKHudManager share] hide];
-        [[MKGTUserLoginManager shared] syncLoginDataWithHome:isHome username:username password:password];
-        MKGTSyncDeviceController *vc = [[MKGTSyncDeviceController alloc] init];
-        vc.deviceList = self.dataList;
-        vc.token = SafeStr(returnData[@"data"][@"access_token"]);
-        [self.navigationController pushViewController:vc animated:YES];
-    } failBlock:^(NSError *error) {
-        [[MKHudManager share] hide];
-        [self.view showCentralToast:error.userInfo[@"errorInfo"]];
-    }];
 }
 
 #pragma mark - 定时刷新

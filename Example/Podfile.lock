@@ -6,6 +6,7 @@ PODS:
   - FMDB/Core (2.7.12)
   - FMDB/standard (2.7.12):
     - FMDB/Core
+  - HHTransition (3.1.2)
   - libxlsxwriter (1.1.9)
   - Masonry (1.1.0)
   - MJRefresh (3.7.9)
@@ -460,16 +461,17 @@ PODS:
     - MKGatewayMeteringTwo/DatabaseManager (= 0.0.1)
     - MKGatewayMeteringTwo/DeviceModel (= 0.0.1)
     - MKGatewayMeteringTwo/Functions (= 0.0.1)
-    - MKGatewayMeteringTwo/LoginManager (= 0.0.1)
     - MKGatewayMeteringTwo/ScannerModuleManager (= 0.0.1)
     - MKGatewayMeteringTwo/SDK (= 0.0.1)
     - MKGatewayMeteringTwo/Target (= 0.0.1)
+    - MKIotDMApp/LoginManager
     - MKScannerCommonModule
     - MLInputDodger
   - MKGatewayMeteringTwo/CTMediator (0.0.1):
     - CTMediator
     - MKBaseModuleLibrary
     - MKCustomUIModule
+    - MKIotDMApp/LoginManager
     - MKScannerCommonModule
     - MLInputDodger
   - MKGatewayMeteringTwo/DatabaseManager (0.0.1):
@@ -477,12 +479,14 @@ PODS:
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKGatewayMeteringTwo/DeviceModel
+    - MKIotDMApp/LoginManager
     - MKScannerCommonModule
     - MLInputDodger
   - MKGatewayMeteringTwo/DeviceModel (0.0.1):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKGatewayMeteringTwo/SDK
+    - MKIotDMApp/LoginManager
     - MKScannerCommonModule
     - MLInputDodger
   - MKGatewayMeteringTwo/Functions (0.0.1):
@@ -491,21 +495,16 @@ PODS:
     - MKGatewayMeteringTwo/CTMediator
     - MKGatewayMeteringTwo/DatabaseManager
     - MKGatewayMeteringTwo/DeviceModel
-    - MKGatewayMeteringTwo/LoginManager
     - MKGatewayMeteringTwo/ScannerModuleManager
     - MKGatewayMeteringTwo/SDK
-    - MKScannerCommonModule
-    - MLInputDodger
-  - MKGatewayMeteringTwo/LoginManager (0.0.1):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-    - MKIotCloudManager
+    - MKIotDMApp/LoginManager
     - MKScannerCommonModule
     - MLInputDodger
   - MKGatewayMeteringTwo/ScannerModuleManager (0.0.1):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKGatewayMeteringTwo/SDK
+    - MKIotDMApp/LoginManager
     - MKScannerCommonModule
     - MLInputDodger
   - MKGatewayMeteringTwo/SDK (0.0.1):
@@ -513,36 +512,21 @@ PODS:
     - MKBaseModuleLibrary
     - MKBaseMQTTModule
     - MKCustomUIModule
+    - MKIotDMApp/LoginManager
     - MKScannerCommonModule
     - MLInputDodger
   - MKGatewayMeteringTwo/Target (0.0.1):
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MKGatewayMeteringTwo/Functions
+    - MKIotDMApp/LoginManager
     - MKScannerCommonModule
     - MLInputDodger
-  - MKIotCloudManager (0.0.13):
-    - MKIotCloudManager/SDK (= 0.0.13)
-    - MKIotCloudManager/View (= 0.0.13)
-  - MKIotCloudManager/SDK (0.0.13):
-    - MKIotCloudManager/SDK/Config (= 0.0.13)
-    - MKIotCloudManager/SDK/MKNetwork (= 0.0.13)
-    - MKIotCloudManager/SDK/NetworkService (= 0.0.13)
-  - MKIotCloudManager/SDK/Config (0.0.13)
-  - MKIotCloudManager/SDK/MKNetwork (0.0.13):
-    - MKBaseModuleLibrary
-    - MKIotCloudManager/SDK/Config
-  - MKIotCloudManager/SDK/NetworkService (0.0.13):
-    - MKBaseModuleLibrary
-    - MKIotCloudManager/SDK/Config
-    - MKIotCloudManager/SDK/MKNetwork
-  - MKIotCloudManager/View (0.0.13):
-    - MKIotCloudManager/View/AccountLoginAlertView (= 0.0.13)
-    - MKIotCloudManager/View/ExitAccountAlertView (= 0.0.13)
-  - MKIotCloudManager/View/AccountLoginAlertView (0.0.13):
-    - MKBaseModuleLibrary
-    - MKCustomUIModule
-  - MKIotCloudManager/View/ExitAccountAlertView (0.0.13):
+  - MKIotDMApp/LoginManager (0.1.4):
+    - HHTransition
+    - MKIotDMApp/Network
+    - MLInputDodger
+  - MKIotDMApp/Network (0.1.4):
     - MKBaseModuleLibrary
     - MKCustomUIModule
   - MKScannerCommonModule (0.1.13):
@@ -2527,11 +2511,13 @@ DEPENDENCIES:
 
 SPEC REPOS:
   https://github.com/lovexiaoxia/MOKO-Specs.git:
+    - MKIotDMApp
     - MKScannerCommonModule
   trunk:
     - CircleProgressBar
     - CTMediator
     - FMDB
+    - HHTransition
     - libxlsxwriter
     - Masonry
     - MJRefresh
@@ -2539,7 +2525,6 @@ SPEC REPOS:
     - MKBaseModuleLibrary
     - MKBaseMQTTModule
     - MKCustomUIModule
-    - MKIotCloudManager
     - MLInputDodger
     - SSZipArchive
     - Toast
@@ -2552,6 +2537,7 @@ SPEC CHECKSUMS:
   CircleProgressBar: 3920079be5224b62b3d9ed6eeb23ac01c835b681
   CTMediator: 3f3578b525b3a46a7a2f92a99922ec40363f4269
   FMDB: 728731dd336af3936ce00f91d9d8495f5718a0e6
+  HHTransition: 67c1bc632c4838e4eb28f07b9be1b927362ae07d
   libxlsxwriter: b013eaa467bbf24336b71b6cac15a6fbaf4e613b
   Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
@@ -2559,13 +2545,13 @@ SPEC CHECKSUMS:
   MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
   MKBaseMQTTModule: 6a934ccf507e0eb807ef8f8a74dacd5d60216834
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
-  MKGatewayMeteringTwo: 5f6e67a272aa62201df5e89e8d6e693e75eb16a3
-  MKIotCloudManager: 42c48390291e8293df22a8b16f6781fb634ac2ac
+  MKGatewayMeteringTwo: b547a93705456f2053bf06711576d6f4454301e2
+  MKIotDMApp: d7783c81b7c3ebdeb8fef3db2ec9d9f1631cf029
   MKScannerCommonModule: 97748cb35e4474a0af7d21854c924e6b69fdc2d9
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
 
-PODFILE CHECKSUM: e30bf7fcf44e2891870380cecaefb18dbfee2489
+PODFILE CHECKSUM: 941cb849a447764853cf499120c82935d68a23ec
 
 COCOAPODS: 1.16.2
