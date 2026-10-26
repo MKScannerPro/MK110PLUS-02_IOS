@@ -1,0 +1,1 @@
+../SDK/MQTT/SDK/MKGTMQTTTaskAdopter.h

@@ -54,7 +54,7 @@ let package = Package(
             exclude: ["Classes/SDK"],
             sources: ["Classes"],
             resources: [.process("Assets")],
-            publicHeadersPath: "Classes",
+            publicHeadersPath: "Classes/PublicHeaders",
             cSettings: [
                 .headerSearchPath("Classes/CTMediator"),
                 .headerSearchPath("Classes/DatabaseManager"),
@@ -133,11 +133,10 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/SyncDevicePage/Controller"),
                 .headerSearchPath("Classes/Functions/SyncDevicePage/Model"),
                 .headerSearchPath("Classes/Functions/SyncDevicePage/View"),
-                .headerSearchPath("Classes/SDK"),
-                .headerSearchPath("Classes/SDK/BLE"),
-                .headerSearchPath("Classes/SDK/MQTT"),
-                .headerSearchPath("Classes/SDK/MQTT/Manager"),
-                .headerSearchPath("Classes/SDK/MQTT/SDK"),
+
+
+
+
                 .headerSearchPath("Classes/ScannerModuleManager"),
                 .headerSearchPath("Classes/Target"),
             ],

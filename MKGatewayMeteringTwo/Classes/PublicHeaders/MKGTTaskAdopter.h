@@ -1,0 +1,1 @@
+../SDK/BLE/MKGTTaskAdopter.h

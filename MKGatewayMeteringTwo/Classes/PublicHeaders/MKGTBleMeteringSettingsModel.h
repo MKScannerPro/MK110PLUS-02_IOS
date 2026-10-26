@@ -1,0 +1,1 @@
+../Functions/AddDeviceModules/Pages/BleMeteringSettingsPage/Model/MKGTBleMeteringSettingsModel.h

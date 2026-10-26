@@ -1,0 +1,1 @@
+../Functions/ManageBleDevicesPage/Model/Pir/MKGTPirSensorParamsPageModel.h

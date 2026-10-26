@@ -4,6 +4,8 @@ typedef NS_ENUM(NSInteger, mk_gt_keyResetType) {
     mk_gt_keyResetType_pressAnyTime,      //Press any time
 };
 
+#ifndef MKGT_FILTER_RELATIONSHIP_DEFINED
+#define MKGT_FILTER_RELATIONSHIP_DEFINED
 typedef NS_ENUM(NSInteger, mk_gt_filterRelationship) {
     mk_gt_filterRelationship_null,
     mk_gt_filterRelationship_mac,
@@ -14,6 +16,7 @@ typedef NS_ENUM(NSInteger, mk_gt_filterRelationship) {
     mk_gt_filterRelationship_advNameOrRawData,
     mk_gt_filterRelationship_advNameAndRawMac,
 };
+#endif
 
 typedef NS_ENUM(NSInteger, mk_gt_filterByTLM) {
     mk_gt_filterByTLM_nonEncrypted,        //Non-encrypted type TLM

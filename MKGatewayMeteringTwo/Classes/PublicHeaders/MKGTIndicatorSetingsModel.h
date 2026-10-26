@@ -1,0 +1,1 @@
+../Functions/SettingPages/IndicatorSettingsPage/Model/MKGTIndicatorSetingsModel.h

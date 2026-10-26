@@ -1,0 +1,1 @@
+../SDK/BLE/MKGTInterface+MKGTConfig.h
