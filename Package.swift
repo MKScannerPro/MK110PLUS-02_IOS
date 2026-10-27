@@ -56,6 +56,9 @@ let package = Package(
             resources: [.process("Assets")],
             cSettings: [
                 .headerSearchPath("Classes/CTMediator"),
+                .headerSearchPath("Classes/SDK/BLE"),
+                .headerSearchPath("Classes/SDK/MQTT/Manager"),
+                .headerSearchPath("Classes/SDK/MQTT/SDK"),
                 .headerSearchPath("Classes/DatabaseManager"),
                 .headerSearchPath("Classes/DeviceModel"),
                 .headerSearchPath("Classes/Functions"),
