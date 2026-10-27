@@ -1,1 +1,0 @@
-../ScannerModuleManager/MKGTScannerModuleManager.h

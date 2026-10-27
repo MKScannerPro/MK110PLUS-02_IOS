@@ -1,1 +1,0 @@
-../Functions/ManageBleDevicesPage/Model/BXPT/MKGTTAdvParamsModel.h

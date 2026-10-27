@@ -1,1 +1,0 @@
-../Functions/AddDeviceModules/Pages/DeviceParamsListPage/Model/MKGTBleAdvBeaconModel.h

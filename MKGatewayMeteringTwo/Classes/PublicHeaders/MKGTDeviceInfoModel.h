@@ -1,1 +1,0 @@
-../Functions/SettingPages/SettingPage/Model/MKGTDeviceInfoModel.h

@@ -1,1 +1,0 @@
-../Functions/ManageBleDevicesPage/Manager/MKGTManageBleDevicesManager.h

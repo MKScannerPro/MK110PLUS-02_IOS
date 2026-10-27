@@ -1,1 +1,0 @@
-../DatabaseManager/MKGTDeviceDatabaseManager.h

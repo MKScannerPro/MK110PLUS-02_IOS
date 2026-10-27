@@ -1,1 +1,0 @@
-../Functions/ManageBleDevicesPage/Adopter/MKGTBleDevicesPageAdopter.h

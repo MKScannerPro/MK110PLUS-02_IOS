@@ -1,1 +1,0 @@
-../Functions/SettingPages/MqttParamsListPage/Model/MKGTMqttParamsModel.h

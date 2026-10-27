@@ -1,1 +1,0 @@
-../Functions/ManageBleDevicesPage/Model/Pir/MKGTPirAdvParamsModel.h
