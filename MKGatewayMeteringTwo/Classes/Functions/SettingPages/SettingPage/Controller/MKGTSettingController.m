@@ -34,7 +34,9 @@
 #import "MKScannerResetByButtonController.h"
 #import "MKScannerOTAController.h"
 
-#import "MKGTDeviceDatabaseManager.h"
+#import "MKScannerDeviceDatabaseManager.h"
+
+#import "MKGTDeviceModel.h"
 
 #import "MKGTMQTTInterface.h"
 
@@ -320,9 +322,10 @@ UITableViewDataSource>
         return;
     }
     [[MKHudManager share] showHUDWithTitle:@"Save..." inView:self.view isPenetration:NO];
-    [MKGTDeviceDatabaseManager updateLocalName:self.localNameAsciiStr
-                                    macAddress:[MKScannerDeviceModelManager shared].macAddress
-                                      sucBlock:^{
+    [MKScannerDeviceDatabaseManager updateLocalName:self.localNameAsciiStr
+                                     macAddress:[MKScannerDeviceModelManager shared].macAddress
+                                         config:[MKGTDeviceModel dbConfig]
+                                       sucBlock:^{
         [[MKHudManager share] hide];
         [[NSNotificationCenter defaultCenter] postNotificationName:@"mk_gt_deviceNameChangedNotification"
                                                             object:nil
@@ -331,7 +334,7 @@ UITableViewDataSource>
                                                               @"deviceName":self.localNameAsciiStr
                                                           }];
     }
-                                   failedBlock:^(NSError * _Nonnull error) {
+                                    failedBlock:^(NSError * _Nonnull error) {
         [[MKHudManager share] hide];
         [self.view showCentralToast:error.userInfo[@"errorInfo"]];
     }];
@@ -366,7 +369,9 @@ UITableViewDataSource>
 
 - (void)removeDevice {
     [[MKHudManager share] showHUDWithTitle:@"Delete..." inView:self.view isPenetration:NO];
-    [MKGTDeviceDatabaseManager deleteDeviceWithMacAddress:[MKScannerDeviceModelManager shared].macAddress sucBlock:^{
+    [MKScannerDeviceDatabaseManager deleteDeviceWithMacAddress:[MKScannerDeviceModelManager shared].macAddress
+                                                    config:[MKGTDeviceModel dbConfig]
+                                                  sucBlock:^{
         [[MKHudManager share] hide];
         [[NSNotificationCenter defaultCenter] postNotificationName:@"mk_gt_deleteDeviceNotification"
                                                             object:nil

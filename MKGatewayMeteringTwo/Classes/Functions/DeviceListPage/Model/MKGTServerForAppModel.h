@@ -8,12 +8,11 @@
 
 #import <Foundation/Foundation.h>
 
-#import "MKGTServerConfigDefines.h"
-#import "MKScannerExcelProtocol.h"
+#import "MKScannerServerForAppProtocol.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKGTServerForAppModel : NSObject<MKGTServerParamsProtocol,MKScannerExcelAppProtocol>
+@interface MKGTServerForAppModel : NSObject<MKScannerServerForAppProtocol>
 
 @property (nonatomic, copy)NSString *host;
 
@@ -53,7 +52,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 /// 更新数据
 /// @param model 数据源
-- (void)updateValue:(MKGTServerForAppModel *)model;
+- (void)updateValue:(NSDictionary *)json;
 
 @end
 

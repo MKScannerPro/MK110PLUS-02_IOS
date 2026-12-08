@@ -10,7 +10,11 @@
 
 #import "MKMacroDefines.h"
 
-#import "MKGTMQTTServerManager.h"
+#import "MKScannerMQTTServerManager.h"
+
+#import "MQTT/MKMQTTServerManager.h"
+
+#import "MKGTServerParamsModel.h"
 
 #import "MKGTMQTTOperation.h"
 
@@ -75,7 +79,9 @@ static dispatch_once_t onceToken;
 
 - (instancetype)init {
     if (self = [super init]) {
-        [[MKGTMQTTServerManager shared] loadDataManager:self];
+        [[MKScannerMQTTServerManager shared] loadDataManager:self];
+        [MKScannerMQTTServerManager shared].serverParamsModel = [[MKGTServerParamsModel alloc] init];
+        [MKScannerMQTTServerManager shared].mqttLogName = @"RemoteGatewayMeteringLogData";
     }
     return self;
 }
@@ -90,13 +96,13 @@ static dispatch_once_t onceToken;
 }
 
 + (void)singleDealloc {
-    [[MKGTMQTTServerManager shared] removeDataManager:manager];
+    [[MKScannerMQTTServerManager shared] removeDataManager:manager];
     onceToken = 0;
     manager = nil;
 }
 
-#pragma mark - MKGTServerManagerProtocol
-- (void)gt_didReceiveMessage:(NSDictionary *)data onTopic:(NSString *)topic {
+#pragma mark - MKScannerServerManagerProtocol
+- (void)mk_scanner_didReceiveMessage:(NSDictionary *)data onTopic:(NSString *)topic {
     if (!ValidDict(data) || !ValidNum(data[@"msg_id"]) || !ValidStr(data[@"device_info"][@"mac"])) {
         return;
     }
@@ -346,56 +352,56 @@ static dispatch_once_t onceToken;
     }
 }
 
-- (void)gt_didChangeState:(MKGTMQTTSessionManagerState)newState {
+- (void)mk_scanner_didChangeState:(MKScannerMQTTSessionManagerState)newState {
     [[NSNotificationCenter defaultCenter] postNotificationName:MKGTMQTTSessionManagerStateChangedNotification object:nil];
 }
 
 #pragma mark - public method
 - (NSString *)currentSubscribeTopic {
-    return [MKGTMQTTServerManager shared].serverParams.subscribeTopic;
+    return [MKScannerMQTTServerManager shared].serverParams.subscribeTopic;
 }
 
 - (NSString *)currentPublishedTopic {
-    return [MKGTMQTTServerManager shared].serverParams.publishTopic;
+    return [MKScannerMQTTServerManager shared].serverParams.publishTopic;
 }
 
-- (id<MKGTServerParamsProtocol>)currentServerParams {
-    return [MKGTMQTTServerManager shared].currentServerParams;
+- (id<MKScannerServerParamsProtocol>)currentServerParams {
+    return [MKScannerMQTTServerManager shared].currentServerParams;
 }
 
-- (BOOL)saveServerParams:(id <MKGTServerParamsProtocol>)protocol {
-    return [[MKGTMQTTServerManager shared] saveServerParams:protocol];
+- (BOOL)saveServerParams:(id <MKScannerServerParamsProtocol>)protocol {
+    return [[MKScannerMQTTServerManager shared] saveServerParams:protocol];
 }
 
 - (BOOL)clearLocalData {
-    return [[MKGTMQTTServerManager shared] clearLocalData];
+    return [[MKScannerMQTTServerManager shared] clearLocalData];
 }
 
 - (BOOL)connect {
-    return [[MKGTMQTTServerManager shared] connect];
+    return [[MKScannerMQTTServerManager shared] connect];
 }
 
 - (void)disconnect {
     if (self.operationQueue.operations.count > 0) {
         [self.operationQueue cancelAllOperations];
     }
-    [[MKGTMQTTServerManager shared] disconnect];
+    [[MKScannerMQTTServerManager shared] disconnect];
 }
 
 - (void)subscriptions:(NSArray <NSString *>*)topicList {
-    [[MKGTMQTTServerManager shared] subscriptions:topicList];
+    [[MKScannerMQTTServerManager shared] subscriptions:topicList];
 }
 
 - (void)unsubscriptions:(NSArray <NSString *>*)topicList {
-    [[MKGTMQTTServerManager shared] unsubscriptions:topicList];
+    [[MKScannerMQTTServerManager shared] unsubscriptions:topicList];
 }
 
 - (void)clearAllSubscriptions {
-    [[MKGTMQTTServerManager shared] clearAllSubscriptions];
+    [[MKScannerMQTTServerManager shared] clearAllSubscriptions];
 }
 
-- (MKGTMQTTSessionManagerState)state {
-    return [MKGTMQTTServerManager shared].state;
+- (MKScannerMQTTSessionManagerState)state {
+    return [MKScannerMQTTServerManager shared].state;
 }
 
 - (void)sendData:(NSDictionary *)data
@@ -458,7 +464,7 @@ static dispatch_once_t onceToken;
     }
     __weak typeof(self) weakSelf = self;
     MKGTMQTTOperation *operation = [[MKGTMQTTOperation alloc] initOperationWithID:taskID macAddress:macAddress commandBlock:^{
-        [[MKGTMQTTServerManager shared] sendData:data topic:topic sucBlock:nil failedBlock:nil];
+        [[MKScannerMQTTServerManager shared] sendData:data topic:topic sucBlock:nil failedBlock:nil];
     } completeBlock:^(NSError * _Nonnull error, id  _Nonnull returnData) {
         __strong typeof(self) sself = weakSelf;
         if (error) {

@@ -38,7 +38,9 @@
 
 #import "MKGTDeviceMQTTParamsModel.h"
 
-#import "MKGTConnectSuccessController.h"
+#import "MKGTConnectSuccessModel.h"
+
+#import "MKScannerConnectSuccessController.h"
 #import "MKGTBleWifiSettingsController.h"
 #import "MKGTBleMeteringSettingsController.h"
 
@@ -249,7 +251,7 @@ static NSString *const noteMsg = @"Please note the WIFI settings and MQTT settin
 
 #pragma mark - event method
 - (void)connectButtonPressed {
-    if ([MKGTMQTTDataManager shared].state == MKGTMQTTSessionManagerStateConnected) {
+    if ([MKGTMQTTDataManager shared].state == MKScannerMQTTSessionManagerStateConnected) {
         [self sendSTACmdToDevice:YES];
         return;
     }
@@ -331,8 +333,9 @@ static NSString *const noteMsg = @"Please note the WIFI settings and MQTT settin
     deviceModel.lwtStatus = [MKGTDeviceMQTTParamsModel shared].deviceModel.lwtStatus;
     deviceModel.lwtTopic = [MKGTDeviceMQTTParamsModel shared].deviceModel.lwtTopic;
         
-    MKGTConnectSuccessController *vc = [[MKGTConnectSuccessController alloc] init];
-    vc.deviceModel = deviceModel;
+    MKGTConnectSuccessModel *model = [[MKGTConnectSuccessModel alloc] init];
+    model.deviceModel = deviceModel;
+    MKScannerConnectSuccessController *vc = [[MKScannerConnectSuccessController alloc] initWithProtocol:model];
     [self.navigationController pushViewController:vc animated:YES];
 }
 

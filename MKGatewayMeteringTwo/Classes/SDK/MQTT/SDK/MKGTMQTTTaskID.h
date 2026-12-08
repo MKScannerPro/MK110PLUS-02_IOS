@@ -1,3 +1,5 @@
+#import <Foundation/Foundation.h>
+
 
 typedef NS_ENUM(NSInteger, mk_gt_serverOperationID) {
     mk_gt_defaultServerOperationID,

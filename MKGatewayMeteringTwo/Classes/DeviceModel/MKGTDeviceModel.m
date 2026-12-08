@@ -8,6 +8,8 @@
 
 #import "MKGTDeviceModel.h"
 
+#import "MKScannerDeviceDBConfig.h"
+
 #import "MKMacroDefines.h"
 
 #import "MKGTMQTTDataManager.h"
@@ -32,6 +34,18 @@
         return [MKGTMQTTDataManager shared].serverParams.subscribeTopic;
     }
     return self.publishedTopic;
+}
+
++ (MKScannerDeviceDBConfig *)dbConfig {
+    static MKScannerDeviceDBConfig *config = nil;
+    static dispatch_once_t onceToken;
+    dispatch_once(&onceToken, ^{
+        config = [MKScannerDeviceDBConfig configWithDBName:@"GTDeviceDB"
+                                                tableName:@"GTDeviceTable"
+                                              deviceClass:[MKGTDeviceModel class]
+                                             extraColumns:@[@"lwtStatus", @"lwtTopic"]];
+    });
+    return config;
 }
 
 @end

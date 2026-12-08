@@ -8,6 +8,8 @@
 
 #import "MKScannerDeviceModel.h"
 
+@class MKScannerDeviceDBConfig;
+
 NS_ASSUME_NONNULL_BEGIN
 
 @interface MKGTDeviceModel : MKScannerDeviceModel
@@ -26,6 +28,11 @@ NS_ASSUME_NONNULL_BEGIN
  */
 - (NSString *)currentPublishedTopic;
 
+
+/**
+ 数据库配置
+ */
++ (MKScannerDeviceDBConfig *)dbConfig;
 
 @end
 

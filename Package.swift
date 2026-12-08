@@ -16,7 +16,7 @@ let package = Package(
             .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseBleModule.git", from: "1.1.6"),
             .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseMQTTModule.git", from: "0.0.11"),
             .package(url: "https://github.com/ccgus/fmdb.git", from: "2.7.0"),
-            .package(url: "https://github.com/MOKO-iOS-Base-Library/MKScannerCommonModule.git", from: "0.1.17"),
+            .package(url: "https://github.com/MOKO-iOS-Base-Library/MKScannerCommonModule.git", from: "0.1.22"),
             .package(url: "git@120.27.8.241:MokoTest/MKIoTDM_iOS.git", from: "0.1.11"),
     ],
     targets: [
@@ -29,12 +29,12 @@ let package = Package(
         ),
         .target(
             name: "MKGatewayMeteringTwoSDKMQTT",
-            dependencies: ["MKBaseMQTTModule", "MKBaseModuleLibrary"],
+            dependencies: ["MKBaseMQTTModule", "MKBaseModuleLibrary", "MKScannerCommonModule"],
             path: "MKGatewayMeteringTwo/Classes/SDK/MQTT",
             publicHeadersPath: ".",
             cSettings: [
-                .headerSearchPath("Manager"),
                 .headerSearchPath("SDK"),
+                .headerSearchPath("SDK/Model"),
             ],
             linkerSettings: [.linkedFramework("CoreBluetooth")]
         ),
@@ -57,9 +57,7 @@ let package = Package(
             cSettings: [
                 .headerSearchPath("Classes/CTMediator"),
                 .headerSearchPath("Classes/SDK/BLE"),
-                .headerSearchPath("Classes/SDK/MQTT/Manager"),
                 .headerSearchPath("Classes/SDK/MQTT/SDK"),
-                .headerSearchPath("Classes/DatabaseManager"),
                 .headerSearchPath("Classes/DeviceModel"),
                 .headerSearchPath("Classes/Functions"),
                 .headerSearchPath("Classes/Functions/AddDeviceModules"),
@@ -71,8 +69,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Controller"),
                 .headerSearchPath("Classes/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/Model"),
                 .headerSearchPath("Classes/Functions/AddDeviceModules/Pages/BleWifiSettingsPage/View"),
-                .headerSearchPath("Classes/Functions/AddDeviceModules/Pages/ConnectSuccessPage"),
-                .headerSearchPath("Classes/Functions/AddDeviceModules/Pages/ConnectSuccessPage/Controller"),
                 .headerSearchPath("Classes/Functions/AddDeviceModules/Pages/DeviceParamsListPage"),
                 .headerSearchPath("Classes/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Controller"),
                 .headerSearchPath("Classes/Functions/AddDeviceModules/Pages/DeviceParamsListPage/Model"),
@@ -115,9 +111,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/ScanPage/Controller"),
                 .headerSearchPath("Classes/Functions/ScanPage/Model"),
                 .headerSearchPath("Classes/Functions/ScanPage/View"),
-                .headerSearchPath("Classes/Functions/ServerForApp"),
-                .headerSearchPath("Classes/Functions/ServerForApp/Controller"),
-                .headerSearchPath("Classes/Functions/ServerForApp/Model"),
                 .headerSearchPath("Classes/Functions/SettingPages"),
                 .headerSearchPath("Classes/Functions/SettingPages/IndicatorSettingsPage"),
                 .headerSearchPath("Classes/Functions/SettingPages/IndicatorSettingsPage/Controller"),

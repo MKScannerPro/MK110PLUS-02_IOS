@@ -29,11 +29,11 @@
 
 #import "MKGTDeviceModel.h"
 
-#import "MKGTMQTTServerManager.h"
+#import "MKScannerMQTTServerManager.h"
 
 #import "MKGTMQTTDataManager.h"
 
-#import "MKGTDeviceDatabaseManager.h"
+#import "MKScannerDeviceDatabaseManager.h"
 
 #import "CTMediator+MKGTAdd.h"
 
@@ -45,7 +45,10 @@
 
 #import "MKGTDeviceListCell.h"
 
-#import "MKGTServerForAppController.h"
+#import "MKScannerServerForAppController.h"
+
+#import "MKGTServerForAppModel.h"
+
 #import "MKGTScanPageController.h"
 #import "MKGTDeviceDataController.h"
 #import "MKGTSyncDeviceController.h"
@@ -86,7 +89,7 @@ MKScannerDeviceModelDelegate>
     [[MKGTMQTTDataManager shared] clearAllSubscriptions];
     [[MKGTMQTTDataManager shared] disconnect];
     [MKGTMQTTDataManager singleDealloc];
-    [MKGTMQTTServerManager singleDealloc];
+    [MKScannerMQTTServerManager singleDealloc];
     [MKGTScannerModuleManager sharedDealloc];
 }
 
@@ -95,7 +98,7 @@ MKScannerDeviceModelDelegate>
     [self loadSubViews];
     if (self.connectServer) {
         //对于从壳工程进来的时候，需要走本地联网流程
-        [[MKGTMQTTServerManager shared] startWork];
+        [[MKScannerMQTTServerManager shared] startWork];
     }
     [MKGTScannerModuleManager shared];
     [self readDataFromDatabase];
@@ -106,7 +109,7 @@ MKScannerDeviceModelDelegate>
 #pragma mark - super method
 
 - (void)rightButtonMethod {
-    MKGTServerForAppController *vc = [[MKGTServerForAppController alloc] init];
+    MKScannerServerForAppController *vc = [[MKScannerServerForAppController alloc] initWithProtocol:[[MKGTServerForAppModel alloc] init]];
     [self.navigationController pushViewController:vc animated:YES];
 }
 
@@ -360,7 +363,7 @@ MKScannerDeviceModelDelegate>
 
 /// 当前MQTT服务器连接状态发生改变
 - (void)serverManagerStateChanged {
-    if ([MKGTMQTTDataManager shared].state == MKGTMQTTSessionManagerStateConnecting) {
+    if ([MKGTMQTTDataManager shared].state == MKScannerMQTTSessionManagerStateConnecting) {
         UIView *customNavBar = [self valueForKey:@"customNavBar"];
         if (customNavBar) {
             [self.loadingView showText:@"Connecting..."
@@ -369,12 +372,12 @@ MKScannerDeviceModelDelegate>
         }
         return;
     }
-    if ([MKGTMQTTDataManager shared].state == MKGTMQTTSessionManagerStateConnected) {
+    if ([MKGTMQTTDataManager shared].state == MKScannerMQTTSessionManagerStateConnected) {
         [self.loadingView hidden];
         self.defaultTitle = @"MKScannerPro";
         return;
     }
-    if ([MKGTMQTTDataManager shared].state == MKGTMQTTSessionManagerStateError) {
+    if ([MKGTMQTTDataManager shared].state == MKScannerMQTTSessionManagerStateError) {
         [self.loadingView hidden];
         self.defaultTitle = @"Connect Failed";
         return;
@@ -514,7 +517,8 @@ MKScannerDeviceModelDelegate>
 
 - (void)readDataFromDatabase {
     [[MKHudManager share] showHUDWithTitle:@"Reading..." inView:self.view isPenetration:NO];
-    [MKGTDeviceDatabaseManager readLocalDeviceWithSucBlock:^(NSArray<MKGTDeviceModel *> * _Nonnull deviceList) {
+    [MKScannerDeviceDatabaseManager readLocalDeviceWithConfig:[MKGTDeviceModel dbConfig]
+                                                 sucBlock:^(NSArray<MKGTDeviceModel *> * _Nonnull deviceList) {
         [[MKHudManager share] hide];
         [self loadTopics:deviceList];
     } failedBlock:^(NSError * _Nonnull error) {
@@ -570,7 +574,9 @@ MKScannerDeviceModelDelegate>
 - (void)removeDeviceFromLocal:(NSInteger)index {
     MKGTDeviceListModel *deviceModel = self.dataList[index];
     [[MKHudManager share] showHUDWithTitle:@"Delete..." inView:self.view isPenetration:NO];
-    [MKGTDeviceDatabaseManager deleteDeviceWithMacAddress:deviceModel.macAddress sucBlock:^{
+    [MKScannerDeviceDatabaseManager deleteDeviceWithMacAddress:deviceModel.macAddress
+                                                    config:[MKGTDeviceModel dbConfig]
+                                                  sucBlock:^{
         [[MKHudManager share] hide];
         [self.dataList removeObject:deviceModel];
         [[MKGTMQTTDataManager shared] unsubscriptions:@[[deviceModel currentPublishedTopic]]];

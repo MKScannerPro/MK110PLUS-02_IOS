@@ -8,7 +8,7 @@
 
 #import <Foundation/Foundation.h>
 
-#import "MKGTServerConfigDefines.h"
+#import "MKScannerServerConfigDefines.h"
 
 #import "MKGTMQTTTaskID.h"
 
@@ -87,18 +87,18 @@ extern NSString *const MKGTReceiveMKTofDistanceDataNotification;
 
 @end
 
-@interface MKGTMQTTDataManager : NSObject<MKGTServerManagerProtocol>
+@interface MKGTMQTTDataManager : NSObject<MKScannerServerManagerProtocol>
 
 @property (nonatomic, weak)id <MKGTReceiveDeviceDatasDelegate>dataDelegate;
 
-@property (nonatomic, assign, readonly)MKGTMQTTSessionManagerState state;
+@property (nonatomic, assign, readonly)MKScannerMQTTSessionManagerState state;
 
 + (MKGTMQTTDataManager *)shared;
 
 + (void)singleDealloc;
 
 /// 当前app连接服务器参数
-@property (nonatomic, strong, readonly, getter=currentServerParams)id <MKGTServerParamsProtocol>serverParams;
+@property (nonatomic, strong, readonly, getter=currentServerParams)id <MKScannerServerParamsProtocol>serverParams;
 
 /// 当前用户有没有设置MQTT的订阅topic，如果设置了，则只能定于这个topic，如果没有设置，则订阅添加的设备的topic
 @property (nonatomic, copy, readonly, getter=currentSubscribeTopic)NSString *subscribeTopic;
@@ -108,7 +108,7 @@ extern NSString *const MKGTReceiveMKTofDistanceDataNotification;
 
 /// 将参数保存到本地，下次启动通过该参数连接服务器
 /// @param protocol protocol
-- (BOOL)saveServerParams:(id <MKGTServerParamsProtocol>)protocol;
+- (BOOL)saveServerParams:(id <MKScannerServerParamsProtocol>)protocol;
 
 /**
  清除本地记录的设置信息
