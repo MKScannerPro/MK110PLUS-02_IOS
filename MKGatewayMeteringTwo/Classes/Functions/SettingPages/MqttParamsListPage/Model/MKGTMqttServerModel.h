@@ -10,9 +10,12 @@
 
 #import "MKScannerMqttServerProtocol.h"
 
+#import "MKGTMQTTConfigDefines.h"
+
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKGTMqttServerModel : NSObject<MKScannerMqttServerProtocol>
+@interface MKGTMqttServerModel : NSObject<MKScannerMqttServerProtocol,mk_gt_modifyMqttServerProtocol,
+mk_gt_modifyMqttServerCertsProtocol>
 
 @property (nonatomic, copy)NSString *host;
 

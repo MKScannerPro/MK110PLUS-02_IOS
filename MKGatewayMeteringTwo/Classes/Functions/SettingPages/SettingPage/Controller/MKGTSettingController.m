@@ -55,7 +55,8 @@
 #import "MKGTResetByButtonPageModel.h"
 
 @interface MKGTSettingController ()<UITableViewDelegate,
-UITableViewDataSource>
+UITableViewDataSource,
+mk_textSwitchCellDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 

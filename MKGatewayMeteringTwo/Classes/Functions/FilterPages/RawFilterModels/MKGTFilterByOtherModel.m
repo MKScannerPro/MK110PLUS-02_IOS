@@ -81,7 +81,7 @@
     }
     [MKGTMQTTInterface gt_configFilterByOtherDatas:self.isOn
                                       relationship:relationship
-                                       rawDataList:tempList
+                                       rawDataList:(NSArray <mk_gt_BLEFilterRawDataProtocol>*)tempList
                                         macAddress:[MKScannerDeviceModelManager shared].macAddress
                                              topic:[MKScannerDeviceModelManager shared].subscribedTopic
                                           sucBlock:^(id  _Nonnull returnData) {

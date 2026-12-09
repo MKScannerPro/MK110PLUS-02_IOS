@@ -130,7 +130,7 @@
     if (!ValidStr(self.firmwareUrl) || self.firmwareUrl.length > 256) {
         return NO;
     }
-    if (self.type != 5 && self.type != 6 && !ValidStr(self.dataUrl) || self.dataUrl.length > 256) {
+    if ((self.type != 5 && self.type != 6 && !ValidStr(self.dataUrl)) || self.dataUrl.length > 256) {
         return NO;
     }
     return YES;

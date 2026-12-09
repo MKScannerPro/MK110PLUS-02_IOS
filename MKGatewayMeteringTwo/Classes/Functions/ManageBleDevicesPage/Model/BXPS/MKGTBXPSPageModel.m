@@ -25,7 +25,7 @@
 #import "MKGTBXPSHistoricalTHDataPageModel.h"
 #import "MKGTBXPSRealTimeTHDataPageModel.h"
 #import "MKGTBXPSRemoteReminderModel.h"
-#import "MKGTBXPSTHDataSampleRateModel.h""
+#import "MKGTBXPSTHDataSampleRateModel.h"
 
 
 @implementation MKGTBXPSPageModel

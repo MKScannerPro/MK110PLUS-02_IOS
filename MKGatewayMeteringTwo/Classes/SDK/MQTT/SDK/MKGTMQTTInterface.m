@@ -1452,7 +1452,7 @@
         [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
         return;
     }
-    if (type != 5 && type != 6 && !dataUrl || dataUrl.length > 256) {
+    if ((type != 5 && type != 6 && !dataUrl) || dataUrl.length > 256) {
         [self operationFailedBlockWithMsg:checkMsg failedBlock:failedBlock];
         return;
     }
